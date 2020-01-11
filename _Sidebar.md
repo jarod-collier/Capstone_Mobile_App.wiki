@@ -6,9 +6,8 @@ Deliverables
 * [Prospectus](https://github.com/dkbramble/studique/wiki/Prospectus)
 
 Journals
-* [Dane's Journal](https://github.com/dkbramble/studique/wiki/Dane's-Journal)
-* [Luke's Journal](https://github.com/dkbramble/studique/wiki/Luke's-Journal)
-* [Jesse's Journal](https://github.com/dkbramble/studique/wiki/Jesse's-Journal)
-* [Kelly's Journal](https://github.com/dkbramble/studique/wiki/Kelly's-Journal)
+* [Jarod's Journal](https://https://github.com/jarod-collier/capstone/wiki/Jarod's-Journal)
+* [Maz's Journal](https://https://github.com/jarod-collier/capstone/wiki/Maz's-Journal)
+* [Brendan's Journal](https://https://github.com/jarod-collier/capstone/wiki/Brendan's-Journal)
 
 Miscellaneous
