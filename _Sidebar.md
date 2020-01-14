@@ -3,7 +3,7 @@ Home
 Final Deliverables
 
 Deliverables
-* [Prospectus](https://github.com/dkbramble/studique/wiki/Prospectus)
+* [Prospectus](https://github.com/jarod-collier/capstone/wiki/Prospectus)
 
 Journals
 * [Jarod's Journal](https://github.com/jarod-collier/capstone/wiki/Jarod's-Journal)
