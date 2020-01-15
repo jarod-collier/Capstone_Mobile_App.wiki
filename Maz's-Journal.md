@@ -7,4 +7,9 @@ Group meeting to decide what the project features should include and work on the
 ### 14/1/2020 (1 hours)
 Completed the 3 parts on the Git Tutorial.
 
-# Total: 4 hours
+### 15/1/2020 (0.5 hour)
+Watched the Git Tutorial.
+
+
+
+# Total: 4.5 hours
