@@ -2,6 +2,9 @@
 Started my development journal, read the capstone info doc.
 
 ### 11/1/2020 (2 hours)
-Group meeting to decide what the project features should include and working on the prospectus.
+Group meeting to decide what the project features should include and work on the prospectus.
 
-# Total: 1 hour
+### 14/1/2020 (1 hours)
+Completed the 3 parts on the Git Tutorial.
+
+# Total: 4 hours
