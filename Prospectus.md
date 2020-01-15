@@ -46,7 +46,6 @@ As our group discussed ideas that we would like to do for a startup, we eventual
 
 ## Relevant Ethical Principles
 **1.01.** Accept full responsibility for their own work.
-
 **2.02.** Not knowingly use software that is obtained or retained either illegally or unethically.
 **3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
 **4.01.** Temper all technical judgments by the need to support and maintain human values.
@@ -54,4 +53,3 @@ As our group discussed ideas that we would like to do for a startup, we eventual
 **6.08.** Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
 **7.04.** Review the work of others in an objective, candid, and properly-documented way.
 **8.01.** Further their knowledge of developments in the analysis, specification, design, development, maintenance, and testing of software and related documents, together with the management of the development process.
-
