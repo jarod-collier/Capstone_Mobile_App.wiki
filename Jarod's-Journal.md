@@ -6,8 +6,12 @@ I have been setting up the GitHub, reading the entirety of the "Capstone Project
 
 This certifies that I have completed the assigned github reading / exercises. Later in the day, also on the 10th, I reorganized this Wiki on Github and I talked with our team to figure out when we can meet tomorrow.
 
-### 1/11/2020 (2 hour)
+### 1/11/2020 (2 hours)
 
 We met at Maz's and discussed the prospectus and how we would want to move forward. By talking through the prospectus, we were able to figure out many of the smaller details that we need for the project and what each of us would like to do.
 
-## Total: 4 hour
+### 1/14/2020 (1.5 hours)
+
+I finished up my part of the prospectus and then I put it onto GitHub's wiki and I had to spend some time getting the format to look like the example prospectus.
+
+## Total: 5.5 hour
