@@ -14,4 +14,8 @@ We met at Maz's and discussed the prospectus and how we would want to move forwa
 
 I finished up my part of the prospectus and then I put it onto GitHub's wiki and I had to spend some time getting the format to look like the example prospectus.
 
-## Total: 5.5 hour
+### 1/15/2020 (2 hours)
+
+Maz, Brendan, and I spent some time today looking into all of the different tools we want to use. We decided we would learn C# on our own, but we looked into Google Firebase and how to implement that as well as how we would use Xamarin and Visual Studio to create a cross-platform app.
+
+## Total: 7.5 hour
