@@ -22,4 +22,8 @@ Maz, Brendan, and I spent some time today looking into all of the different tool
 
 I spent some time learning the C# language and getting familiar with it. I did some exercises on W3Schools as well.
 
-## Total: 9.5 hour
+### 1/21/2020 (3 hours)
+
+I took some time out of the night and roughly drew out how I have envisioned the app to look like. Essentially, I created the storyboard for the app and how the different users will interact with it. I will then get these pictures to Maz who is going to make it look nice with some software.
+
+## Total: 12.5 hour
