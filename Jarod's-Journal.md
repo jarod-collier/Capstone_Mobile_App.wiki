@@ -18,4 +18,8 @@ I finished up my part of the prospectus and then I put it onto GitHub's wiki and
 
 Maz, Brendan, and I spent some time today looking into all of the different tools we want to use. We decided we would learn C# on our own, but we looked into Google Firebase and how to implement that as well as how we would use Xamarin and Visual Studio to create a cross-platform app.
 
-## Total: 7.5 hour
+### 1/20/2020 (2 hours)
+
+I spent some time learning the C# language and getting familiar with it. I did some exercises on W3Schools as well.
+
+## Total: 9.5 hour
