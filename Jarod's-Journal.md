@@ -30,4 +30,8 @@ I took some time out of the night and roughly drew out how I have envisioned the
 
 I finished up the basic ideas for the app in drawing and I started working on the feasibility report.
 
-## Total: 14.5 hour
+### 1/23/2020 (1 hour)
+
+I looked into getting React Native set up on my computer. I had to install node.js and this windows subsystem for Linux onto my computer.
+
+## Total: 15.5 hour
