@@ -26,4 +26,8 @@ I spent some time learning the C# language and getting familiar with it. I did s
 
 I took some time out of the night and roughly drew out how I have envisioned the app to look like. Essentially, I created the storyboard for the app and how the different users will interact with it. I will then get these pictures to Maz who is going to make it look nice with some software.
 
-## Total: 12.5 hour
+### 1/22/2020 (2 hours)
+
+I finished up the basic ideas for the app in drawing and I started working on the feasibility report.
+
+## Total: 14.5 hour
