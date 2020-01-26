@@ -19,7 +19,7 @@ Created 3 more screens for the low fidelity prototype.
 ### 1/25/2020 (2 hour)
 Finished the last screen for the prototype. Created the storyboard. Added them to the feasibility report doc.
 
-### 1/26/2020 (3 hour)
-Finished the storyboard, the system organization, and development parts of the feasibility report.
+### 1/26/2020 (4 hour)
+Finished the storyboard, the system organization, and development parts of the feasibility report. Installed react native.
 
-# Total: 15.5 hours
+# Total: 16.5 hours
