@@ -34,8 +34,12 @@ I finished up the basic ideas for the app in drawing and I started working on th
 
 I looked into getting React Native set up on my computer. I had to install node.js and this windows subsystem for Linux onto my computer.
 
-### 1/24/20202 (1.5 hours)
+### 1/24/2020 (1.5 hours)
 
 I ran into issues downloading the Windows Subsystem for Linux yesterday and so today I spent some time reinstalling it and fixing issues so that I could get react native to work.
 
-## Total: 17 hours
+### 1/25/2020 (2 hours)
+
+Researched React Native and what exactly it is and how we will use that to create a cross-platform app. Worked more on the feasibility report. 
+
+## Total: 19 hours
