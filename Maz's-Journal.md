@@ -7,9 +7,17 @@ Group meeting to decide what the project features should include and work on the
 ### 1/14/2020 (1 hours)
 Completed the 3 parts on the Git Tutorial.
 
-### 1/15/2020 (2.5 hour)
+### 1/15/2020 (2.5 hours)
 Watched the Git Tutorial, had a meeting with the team discussing what tools to use.
 
+### 1/22/2020 (3 hours)
+Started creating the low fidelity prototype, 7 screens created.
+
+### 1/23/2020 (1 hour)
+Created 3 more screens for the low fidelity prototype.
+
+### 1/25/2020 (2 hour)
+Finished the last screen for the prototype. Created the storyboard. Added them to the feasibility report doc.
 
 
-# Total: 6.5 hours
+# Total: 12.5 hours
