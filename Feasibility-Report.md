@@ -101,7 +101,7 @@ After the user successfully signs up, the user will be able to access the main f
 
 ![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/5.png "Main Feed")
 
-**Figure 7: The main feed page**
+**Figure 7: The main feed screen**
 
 To display the full thread of a specific question, the user would have to click on the question box, and that will bring them to that thread’s screen. The thread screen contains the full question and the responses. Figure 8 shows an example of a question thread screen.
 
