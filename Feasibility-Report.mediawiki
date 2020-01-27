@@ -19,8 +19,8 @@ The Node.js and watchman libraries will be used to rebuild and determine what fi
 Our main code repository will be hosted on a public GitHub repository. Within the repository will be the Firebase server code and the front-end React Native code. Each of these directories will contain subdirectories for each component of the application. As seen in Figure 1, within the subdirectory of the app itself, there will be sections for the iOS code and the android code. Much of the data layer will be shared, but there will have to be different parts of the code dedicated to each operating system to make the app look like it was built natively for each OS. 
 
 
-**Figure 1: Sample Repository Structure**
 
+**Figure 1: Sample Repository Structure**
 
 
 # Preliminary Database Structure
