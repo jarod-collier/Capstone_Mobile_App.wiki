@@ -1,9 +1,7 @@
-Jarod Collier, Mazen Ashgar, Brendan Cronan
-Dr. Engelsma
-CIS 467
-1/27/2020
+### Team St. Johns
+**Jarod Collier, Mazen Ashgar, Brendan Cronan**
 
-Overview 
+# Overview 
 Team St. Johns looks to build an interactive forum app that connects the Christian community around the clock. Using React Nativ’s tools and frameworks, we are creating an Instagram-like app that has a main scrolling page, a page to add a post, a resources tab, and a user’s profile page. By utilizing Google Firebase’s database, we can keep track of users and their questions to provide an experience where answers are based and sorted on user privilege. The purpose of this sorting is to emphasize responses from a pastor so that another user does not have to go searching for the “top-rated answer.”
 
 Languages
