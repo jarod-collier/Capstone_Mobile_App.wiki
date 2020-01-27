@@ -25,7 +25,7 @@ Our main code repository will be hosted on a public GitHub repository. Within th
 
 # Preliminary Database Structure
 
-Our system’s database will be run on Google’s Firebase Realtime DB service.  This service will enable us to implement authentication, user permissions, file hosting (if needed) and real time updates all in a simple API to allow the app to work seamlessly with many users.  Hosting the questions and responses on the database as well as user profile information will allow a simple fetch and display process that enables us to focus on user experience and ease of use.  The database will be structured like so:
+Our system’s database will be run on Google’s Firebase Realtime DB service.  This service will enable us to implement authentication, user permissions, file hosting (if needed) and real-time updates all in a simple API to allow the app to work seamlessly with many users.  Hosting the questions and responses on the database as well as user profile information will allow a simple fetch and display process that enables us to focus on user experience and ease of use.  The database will be structured like so:
 1. A user authentication/profile database for tracking interactions within the app such as posts made, posts commented on, and reputation score. The privileged users will have added keys such as a security code, description, where they went to seminary, and where they preach at.
 2. A database for each question that has answers as elements along with references to their respective user’s profile.
 3. An events database that keeps track of all of the local events that are happening in the community.
