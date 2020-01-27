@@ -42,4 +42,8 @@ I ran into issues downloading the Windows Subsystem for Linux yesterday and so t
 
 Researched React Native and what exactly it is and how we will use that to create a cross-platform app. Worked more on the feasibility report. 
 
-## Total: 19 hours
+### 1/26/2020 ( 9 hours)
+
+I spent most of the day researching more about React Native and getting that project initially set up. I downloaded a whole bunch of modules to my computer using that Windows Subsystem for Linux and using npm and apt. I also wrote a lot of the Feasibility Report and I created the presentation for the Feasibility report as well. I just am finishing up getting the feasibility report to look nice on GitHub.
+
+## Total: 28 hours
