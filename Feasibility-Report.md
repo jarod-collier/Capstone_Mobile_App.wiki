@@ -19,7 +19,7 @@ The Node.js and watchman libraries will be used to rebuild and determine what fi
 Our main code repository will be hosted on a public GitHub repository. Within the repository will be the Firebase server code and the front-end React Native code. Each of these directories will contain subdirectories for each component of the application. As seen in Figure 1, within the subdirectory of the app itself, there will be sections for the iOS code and the android code. Much of the data layer will be shared, but there will have to be different parts of the code dedicated to each operating system to make the app look like it was built natively for each OS. 
 
 
-![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/tree_structure.png "Logo Title Text 1")
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/tree_structure.png "tree structure")
 
 **Figure 1: Sample Repository Structure**
 
@@ -36,6 +36,8 @@ We plan to add more functionality if the need arises but this should cover much 
 # System Organization
 
 The system architecture of how this mobile app will be organized is simple. In a client/server technique, this app will communicate with multiple instances of databases to retrieve information and display it to the user. All the questions, responses, user information, and events will be stored in their respective databases. The app will need an internet connection to communicate with the Firebase servers. The user interface is the core of this app. The user will interact with the interface and the app will load the contents of the screens from the database related to that screen. 
+
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/System%20Orangization.png "System Organization")
 
 **Figure 2: System Overview**
 
@@ -73,37 +75,55 @@ As with any app that supports user profiles, it is necessary to allow the user t
 
 When the user downloads the app they will be brought to the login screen as shown in Figure 3.
 
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/1.png "Login Screen")
+
 **Figure 3: Login screen**
 
 If the user is a returning user, they can simply log in with their username and password. Upon successful login, the app will take them to the main page. However, if the user is new, they will have to sign up. Clicking on the sign-up button will take them to the user type page shown in Figure 4. 
+
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/2.png "User Type Screen")
 
 **Figure 4: User type screen**
 
 The user type page determines is the user signing up is a regular user or a pastor, in which the pastor user has more privileges than the regular user. Anyone can sign up as a regular user, but a pastor user needs a pre-generated security code to verify pastors so that there is a network of trusted pastors in the app. This will ensure that the pastors are actively communicating with each other as the only way this new pastor will be able to get the code will be if they ask an already registered pastor. The app will prompt for the security code upon clicking the pastor option, which is shown in Figure 5.
 
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/3.png "Security Code")
+
 **Figure 5: The app prompts for a security code to register a new pastor user**
 
 Upon a successful security code input, the user will be brought to the user information data input. This page is the same for a pastor user or a regular user, except that the user has more information that they can provide. The user information data input for both types of users is shown in Figure 6.
 
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/4.png "Data Input Screen")
+
 **Figure 6: User information data input screen**
 
 After the user successfully signs up, the user will be able to access the main feed where the recent posts will be shown. Users can respond, like, and report posts. Figure 7 shows the main feed screen. An optional feature is also shown on this prototype, which is the translation button.
-   
+
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/5.png "Main Feed")
+
 **Figure 7: The main feed page**
 
 To display the full thread of a specific question, the user would have to click on the question box, and that will bring them to that thread’s screen. The thread screen contains the full question and the responses. Figure 8 shows an example of a question thread screen.
+
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/6.png "Threads")
 
 **Figure 8: A sample of a thread screen**
 
 Users can create new posts by click on the “+” sign that is on the navigation menu at the bottom of the screen. Figure 9 shows the new post creation screen.
 
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/7.png "Creating a post")
+
 **Figure 9: Creating a new post screen**
 
 The navigation menu also has a calendar icon that will bring users to relevant events happening near them. Figure 10 shows the events screen.
 
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/8.png "Events Screen")
+
 **Figure 10: Events screen**
 
 Users can view and modify their profiles. The user icon on the navigation menu will bring users to their profiles. Figure 11 shows examples of both types of user profiles.
+
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/9.png "Profile Screen")
 
 **Figure 11: Profile screen**
 
