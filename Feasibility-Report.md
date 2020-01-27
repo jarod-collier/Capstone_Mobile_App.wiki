@@ -20,6 +20,7 @@ Our main code repository will be hosted on a public GitHub repository. Within th
 
 
 ![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/tree_structure.png "Logo Title Text 1")
+
 **Figure 1: Sample Repository Structure**
 
 
