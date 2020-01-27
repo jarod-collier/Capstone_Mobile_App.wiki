@@ -4,6 +4,7 @@ Final Deliverables
 
 Deliverables
 * [Prospectus](https://github.com/jarod-collier/capstone/wiki/Prospectus)
+* [Feasibility Report](https://github.com/jarod-collier/capstone/wiki/Feasibility-Report)
 
 Journals
 * [Jarod's Journal](https://github.com/jarod-collier/capstone/wiki/Jarod's-Journal)
