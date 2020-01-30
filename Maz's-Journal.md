@@ -22,4 +22,7 @@ Finished the last screen for the prototype. Created the storyboard. Added them t
 ### 1/26/2020 (4 hour)
 Finished the storyboard, the system organization, and development parts of the feasibility report. Installed react native.
 
-# Total: 16.5 hours
+### 1/29/2020 (1.5 hour)
+re-initialized the react-native project from the git repo, tested that it works. My laptop took longer than expected running the emulator. 
+
+# Total: 18 hours
