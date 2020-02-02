@@ -46,4 +46,16 @@ Researched React Native and what exactly it is and how we will use that to creat
 
 I spent most of the day researching more about React Native and getting that project initially set up. I downloaded a whole bunch of modules to my computer using that Windows Subsystem for Linux and using npm and apt. I also wrote a lot of the Feasibility Report and I created the presentation for the Feasibility report as well. I just am finishing up getting the feasibility report to look nice on GitHub.
 
-## Total: 28 hours
+### 1/29/2020 ( 2 hours)
+
+I researched more into how to start up using react native as there was an error when I tried to build the project. I followed a bunch of tutorials and installed a lot of different packages to try to make it so I could run react native's version of "hello world".  
+
+### 1/31/2020 ( 1 hour) 
+
+I talked with Maz about how we wanted to structure the project and figured out we should replace certain files on GitHub so that the project will run properly. 
+
+### 2/1/2020 ( 2 hours)
+
+I am now starting to see that developing an iOS app on a Windows computer is going to be quite troublesome. So I am researching how I should handle that moving forward. 
+
+## Total: 33 hours
