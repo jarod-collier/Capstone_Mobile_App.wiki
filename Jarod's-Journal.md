@@ -58,4 +58,8 @@ I talked with Maz about how we wanted to structure the project and figured out w
 
 I am now starting to see that developing an iOS app on a Windows computer is going to be quite troublesome. So I am researching how I should handle that moving forward. 
 
-## Total: 33 hours
+### 2/2/2020 ( 7.5 hours)
+
+I spent most of Sunday continuing to look into how I can develop apps on my Windows machine while I have an iPhone. It appears to be quite tedious and I tried installing many different libraries and platforms to get it to work with React Native. I tried Ipadian, looking into Hackintosh, looking into a VM, and all of it seems to be too much work to simply develop an app.
+
+## Total: 40.5 hours
