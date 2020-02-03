@@ -20,9 +20,12 @@ Created 3 more screens for the low fidelity prototype.
 Finished the last screen for the prototype. Created the storyboard. Added them to the feasibility report doc.
 
 ### 1/26/2020 (4 hour)
-Finished the storyboard, the system organization, and development parts of the feasibility report. Installed react native.
+Finished the storyboard, the system organization, and development parts of the feasibility report.
 
 ### 1/29/2020 (1.5 hour)
-re-initialized the react-native project from the git repo, tested that it works. My laptop took longer than expected running the emulator. 
+Re-initialized the react-native project from the git repo, tested that it works. My laptop took longer than expected running the emulator. 
 
-# Total: 18 hours
+### 2/2/2020 (8 hour)
+Installed VSCode. I installed react-native, started a tutorial project but ran into simulation issues, kept working on solving them.
+
+# Total: 27 hours
