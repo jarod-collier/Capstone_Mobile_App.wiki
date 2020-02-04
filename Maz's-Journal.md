@@ -28,4 +28,7 @@ Re-initialized the react-native project from the git repo, tested that it works.
 ### 2/2/2020 (8 hour)
 Installed VSCode. I installed react-native, started a tutorial project but ran into simulation issues, kept working on solving them.
 
-# Total: 27 hours
+### 2/3/2020 (5 hour)
+Created a basic login screen to test the functionality of the database. 
+
+# Total: 32 hours
