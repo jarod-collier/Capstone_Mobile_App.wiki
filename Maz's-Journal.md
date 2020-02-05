@@ -31,4 +31,7 @@ Installed VSCode. I installed react-native, started a tutorial project but ran i
 ### 2/3/2020 (5 hour)
 Created a basic login screen to test the functionality of the database. 
 
-# Total: 32 hours
+### 2/4/2020 (2 hour)
+Created the UserType Screen. 
+
+# Total: 34 hours
