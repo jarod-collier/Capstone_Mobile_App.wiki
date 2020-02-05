@@ -28,10 +28,10 @@ Re-initialized the react-native project from the git repo, tested that it works.
 ### 2/2/2020 (8 hour)
 Installed VSCode. I installed react-native, started a tutorial project but ran into simulation issues, kept working on solving them.
 
-### 2/3/2020 (5 hour)
-Created a basic login screen to test the functionality of the database. 
+### 2/3/2020 (7 hour)
+Finished a basic login screen to test the functionality of the database, started UserType Screen. 
 
-### 2/4/2020 (2 hour)
-Created the UserType Screen. 
+### 2/4/2020 (4 hour)
+Finished UserType Screen, PastorsSecurityCode Screen, UserSignUp Screen, PastorSignUp Screen. 
 
 # Total: 34 hours
