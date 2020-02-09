@@ -62,4 +62,20 @@ I am now starting to see that developing an iOS app on a Windows computer is goi
 
 I spent most of Sunday continuing to look into how I can develop apps on my Windows machine while I have an iPhone. It appears to be quite tedious and I tried installing many different libraries and platforms to get it to work with React Native. I tried Ipadian, looking into Hackintosh, looking into a VM, and all of it seems to be too much work to simply develop an app.
 
-## Total: 40.5 hours
+### 2/3/2020 ( 1 hour)
+
+Met with Dr. Engelsma and Maz and we discussed how we should move forward developing the app. We learned that Maz should focus on iOS and I should focus on Android.
+
+### 2/7/2020 ( 2 hours) 
+
+Downloaded Android Studio and ran some sample "hello world" programs to learn how the android emulator worked.
+
+### 2/8/2020 ( 1.5 hours)
+
+After having practiced on other projects, I opened up our project to run it and saw that there were some issues on the Android side. I called Maz and we talked through some of the code to figure out how to move forward and where there could be issues.
+
+### 2/9/2020 ( 6.5 hours)
+
+Worked on finishing up the Sprint 1 report and getting everything set up for Sprint 2. I talked with Maz about what we want to do for Sprint 2 and how we should organize everything. I started looking into the code about this issue where there are errors on the Android side. 
+
+## Total: 51.5 hours
