@@ -34,4 +34,7 @@ Finished a basic login screen to test the functionality of the database, started
 ### 2/4/2020 (4 hour)
 Finished UserType Screen, PastorsSecurityCode Screen, UserSignUp Screen, PastorSignUp Screen. 
 
-# Total: 37 hours
+### 2/9/2020 (2 hour)
+Wrote my part of the sprint 1 report. Added issues for sprint 2. 
+
+# Total: 39 hours
