@@ -44,7 +44,7 @@ Update of burn down chart
 
 Our burndown chart unfortunately looks like the classic example of a group forgetting to update their issues until the very last day. We had been researching over the course of the sprint and it wasn’t until we read the example Sprint 1 report that we found out that we should make each individual research item its own issue so it can be tracked better. Issues such as “Research more about React Native” is too broad and so we can not close that until the end of the sprint anyways. So our burndown chart will look rather lame, but it is shown in Figure 1. 
 
-
+![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/sprint_1_burndown.png "Sprint 1 Burndown Chart")
 
 Figure 1: Sprint 1 Burndown Chart
 
