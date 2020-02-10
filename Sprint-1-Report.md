@@ -14,7 +14,7 @@ Jarod’s intentions for Sprint 1 were largely to address the two issues of “F
 
 As for Mazen, He intended to start creating the basic front-end screen. By creating the basic screens, mazen wanted to make sure that user input can be taken to test the database functionality. The screens do not need to be complete, however, the basic structure of how it should look and function was the intended plan.
 
-Brendan:
+Brendan's main focus for this sprint was to get the development environment set up properly as well as to create and initialize a Firebase database.  He intended to perform the preliminary linkages between the database and the app and design the database structure used for the project.  
 
 ## Progress Reflection
 
@@ -22,7 +22,7 @@ To date, Jarod is rather pleased with the progress of the team to date. He feels
 
 Mazen is feeling confident that the project is on track after 5 out of the 11 basic screens have been developed. The screens are basic as in it has the text input boxes that are needed and the inputs can be saved to variables to interact with the database. More testing could have been done to test the functionality of the database with the variables to confirm that it is sufficient. As a team, the progress of development has been appropriate with the fact that some team members are having issues with react-native and the emulators. 
 
-Brendan:
+Brendan is confident in the database design concept and thinks that it will be a good start that can be built upon and refined as needed.  Additionally, the initialization of the Firebase DB was successful.  However, there were some roadblocks that led to certain goals not being met to his desired level.
 
 ## Problems Encountered
 
@@ -30,7 +30,7 @@ Jarod has noticed there have been a few problems technically and as far as group
 
 Mazen had issues when trying to connect the screens, to have a button switch screens for the user. The official documentation says to install specific libraries, however, issues were encountered when trying to compile after trying to use StackContainers. Moreover, Mazen was able to display all the screens that were developed on an iOS emulator, but when Jarod ran the same code on the Android emulator he ran into issues displaying certain screen which was weird, because the screens that had issues didn’t have any components that are different than the screens that were successfully displayed. Also, the team has been able to get a graphic designer to create the logo for the app, but haven’t been able to find someone to style the backgrounds and design of the app. As for group management, unfortunately full group meetings were hard to plan due to some members being busy. Yet, discord meetings were easier to do. 
 
-Brendan:
+Brendan encountered a lot of problems loading the application on both IOS and Android that caused a large time sink.  Additionally, after initializing the Firebase DB, he had several difficulties linking that process with the app but is optimistic after a lot of unplanned research that early in the next sprint it should be remedied.  
 
 ## Projected Progress
 
@@ -38,9 +38,9 @@ In terms of what Jarod is concerned with for the backlog of Sprint 2, there will
 
 Mazen believes that Sprint 2 should be more detailed and divide the general issues into multiple specific ones. He will make sure to break the issues he will be working on to more manageable smaller and definitive issues. That will make the velocity chart look better and more accurate. The current Sprint 2 issues will get two more issues from Sprint 1 which are concerned with the Firebase. 
 
-Brendan:
+In the next sprint, Brendan aims to iron out the oddities of the Firebase DB connections and to finalize the DB design with the group so that we can design our application intelligently around this.  Similarly to his teammates, Brendan also aims to be much more specific and intentional about ZenHub management so that they can accurately assess the group's progress.  
 
-## Update of burn down chart
+## Update of burndown chart
 
 Our burndown chart, unfortunately, looks like the classic example of a group forgetting to update their issues until the very last day. We had been researching over the course of the sprint and it wasn’t until we read the example Sprint 1 report that we found out that we should make each individual research item its own issue so it can be tracked better. Issues such as “Research more about React Native” is too broad and so we can not close that until the end of the sprint anyways. So our burndown chart will look rather lame, but it is shown in Figure 1. 
 
