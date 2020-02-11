@@ -10,8 +10,6 @@ I finished up my part of the prospectus and made sure it looked right on github.
 ### 1/15/2020 (2 hours)
 Met and discussed project details and began research on possible methods/libraries we would use and determined that we would need Visual studio in combinations with Xamarin
 
-//6 hours
-
 ### 1/17/2020 (2 hours)
 Worked some on feasibility report research.
 
@@ -62,7 +60,7 @@ Decided on overall Firebase/database structure, design, and strategy working to 
 Worked on the Sprint report and wrote code to begin linking app and Firebase.
 
 #Sprint 1 End
-####Sprint 1 total hours: 30 Hours
+**Sprint 1 total hours: 30 Hours**
 
 
 # Total Hours: 46
