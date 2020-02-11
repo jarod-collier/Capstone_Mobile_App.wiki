@@ -23,8 +23,10 @@ Started work on setting up dev environment.
 ### 1/26/2020 (1 hours)
 Worked on formatting and content for feasibility report and PowerPoint presentation.
 
-#Sprint 1 start
-###Total hours at the beginning of Sprint 1: 16 hours.
+***
+
+# Sprint 1 start
+### Total hours at the beginning of Sprint 1: 16 hours.
 
 **Note:**
 _During the beginning of this sprint, I had severe computer issues (basically didn't have an OS) that forced me to do a complete system wipe and took me nearly a week to resolve the complex issue.  Therefore, I was not able to get the dev environment set up on the laptop until much later.  This led to much of my progress being wiped and a major setback for any code development._
@@ -59,8 +61,20 @@ Decided on overall Firebase/database structure, design, and strategy working to 
 ### 2/09/2020 (4 hours)
 Worked on the Sprint report and wrote code to begin linking app and Firebase.
 
-#Sprint 1 End
-**Sprint 1 total hours: 30 Hours**
+# Sprint 1 End
+**Sprint 1 total hours: 30**
+
+***
+
+# Sprint 2 Start
+**Hours at beginning of Sprint 2: 46
+
+
+
+# Sprint 2 End
+**Sprint 2 total hours: ?**
+
+
 
 
 # Total Hours: 46
