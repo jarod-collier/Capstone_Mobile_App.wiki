@@ -78,4 +78,8 @@ After having practiced on other projects, I opened up our project to run it and 
 
 Worked on finishing up the Sprint 1 report and getting everything set up for Sprint 2. I talked with Maz about what we want to do for Sprint 2 and how we should organize everything. I started looking into the code about this issue where there are errors on the Android side. 
 
-## Total: 51.5 hours
+### 2/10/2020 ( 2 hours)
+
+Fixed the issue where the app wasn't loading on the android side and I started researching how to link screens within the app.
+
+## Total: 53.5 hours
