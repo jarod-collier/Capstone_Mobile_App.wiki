@@ -37,4 +37,7 @@ Finished UserType Screen, PastorsSecurityCode Screen, UserSignUp Screen, PastorS
 ### 2/9/2020 (2 hour)
 Wrote my part of the sprint 1 report. Added issues for sprint 2. 
 
-# Total: 39 hours
+### 2/13/2020 (4 hour)
+Team meeting, rebuilding the project to fix navigation issues. Setup the project on the iMac for faster development.
+
+# Total: 43 hours
