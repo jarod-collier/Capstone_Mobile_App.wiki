@@ -41,5 +41,5 @@ Wrote my part of the sprint 1 report. Added issues for sprint 2.
 Team meeting, rebuilding the project to fix navigation issues. Setup the project on the iMac for faster development.
 
 ### 2/15/2020 (5 hour)
-Downloaded android studio to run both environments. I had issues compiling on both the iMac for ios and laptop for android. 
+Downloaded android studio to run both environments. I had issues compiling on both the iMac for iOS and laptop for android. iOS fixed 
 # Total: 43 hours
