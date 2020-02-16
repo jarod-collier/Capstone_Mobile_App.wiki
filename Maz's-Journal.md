@@ -42,4 +42,8 @@ Team meeting, rebuilding the project to fix navigation issues. Setup the project
 
 ### 2/15/2020 (6 hour)
 Downloaded android studio to run both environments. I had issues compiling on both the iMac for iOS and laptop for android. iOS fixed. Created a basic new post screen.
-# Total: 49 hours
+
+### 2/16/2020 (1 hour)
+Worked on fixing the android issues and finishing the basic new post screen (had issues with the checkboxes).
+
+# Total: 50 hours
