@@ -82,4 +82,8 @@ Worked on finishing up the Sprint 1 report and getting everything set up for Spr
 
 Fixed the issue where the app wasn't loading on the android side and I started researching how to link screens within the app.
 
-## Total: 53.5 hours
+### 2/12/2020 ( 3 hours)
+
+I was successfully able to link the login screen with the sign-up screen on button press.
+
+## Total: 56.5 hours
