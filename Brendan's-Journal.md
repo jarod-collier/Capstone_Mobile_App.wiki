@@ -67,7 +67,16 @@ Worked on the Sprint report and wrote code to begin linking app and Firebase.
 ***
 
 # Sprint 2 Start
-**Hours at beginning of Sprint 2: 46
+**Hours at beginning of Sprint 2: 46**
+
+### 2/13/2020 (4 hours)
+Group meeting. Refactored our git process and reinforced our Zenhub process so that we can get better statistics and feedback throughout the sprint.
+
+### 2/13/2020 (1 hours)
+Finished setting up Firebase account and linking it to the app.
+
+### 2/17/2020 (3 hours)
+
 
 
 
