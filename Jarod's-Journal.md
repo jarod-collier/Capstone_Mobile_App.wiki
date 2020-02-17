@@ -86,4 +86,8 @@ Fixed the issue where the app wasn't loading on the android side and I started r
 
 I was successfully able to link the login screen with the sign-up screen on button press.
 
-## Total: 56.5 hours
+### 2/13/2020 ( 2.5 hours)
+
+We met as a group and discussed how we want to move forward with different branches on Git and how to manage pull requests. We also made sure that all of us are up to date on the project and that we each can run it.
+
+## Total: 59 hours
