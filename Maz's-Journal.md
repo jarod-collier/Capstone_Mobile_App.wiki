@@ -46,4 +46,7 @@ Downloaded android studio to run both environments. I had issues compiling on bo
 ### 2/16/2020 (5 hour)
 Worked on fixing the android issues (not yet fixed) and finishing the basic new post screen (had issues with the checkboxes). created a pull request for the new screen.
 
-# Total: 54 hours
+### 2/18/2020 (2 hour)
+Android emulator finally works. Started working on issue #23.
+
+# Total: 56 hours
