@@ -49,4 +49,7 @@ Worked on fixing the android issues (not yet fixed) and finishing the basic new 
 ### 2/18/2020 (2 hour)
 Android emulator finally works. Started working on issue #23.
 
-# Total: 56 hours
+### 2/19/2020 (3 hour)
+Group meeting reviewed pull requests and merged. Imported FireBase to the project. Worked with Jarod on the android vs. ios buttons issue.
+
+# Total: 59 hours
