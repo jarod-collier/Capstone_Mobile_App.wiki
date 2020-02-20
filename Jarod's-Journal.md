@@ -90,4 +90,8 @@ I was successfully able to link the login screen with the sign-up screen on butt
 
 We met as a group and discussed how we want to move forward with different branches on Git and how to manage pull requests. We also made sure that all of us are up to date on the project and that we each can run it.
 
-## Total: 59 hours
+### 2/19/2020 ( 10 hours)
+
+I went quite hard today and I wanted to fix the issue where the app wasn't quite looking as good on Android as it was on iOS. That turned into learning how we should platform-specific code. That wasn't too intense though and I soon became able to fix my initial problem of messing with the differences in UI. After talking with the team, we then decided that the changes I made were preferable and so I went and updated all of the other files to match the pattern that I had done. I also spent a lot of time working on reviewing GitHub pull requests and helping everyone with merging different branches together on Git.
+
+## Total: 69 hours
