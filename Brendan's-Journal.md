@@ -25,9 +25,6 @@ Worked on formatting and content for feasibility report and PowerPoint presentat
 
 ***
 
-# Sprint 1 start
-### Total hours at the beginning of Sprint 1: 16 hours.
-
 **Note:**
 _During the beginning of this sprint, I had severe computer issues (basically didn't have an OS) that forced me to do a complete system wipe and took me nearly a week to resolve the complex issue.  Therefore, I was not able to get the dev environment set up on the laptop until much later.  This led to much of my progress being wiped and a major setback for any code development._
 
@@ -61,13 +58,8 @@ Decided on overall Firebase/database structure, design, and strategy working to 
 ### 2/09/2020 (4 hours)
 Worked on the Sprint report and wrote code to begin linking app and Firebase.
 
-# Sprint 1 End
-**Sprint 1 total hours: 30**
-
 ***
 
-# Sprint 2 Start
-**Hours at beginning of Sprint 2: 46**
 
 ### 2/13/2020 (4 hours)
 Group meeting. Refactored our git process and reinforced our Zenhub process so that we can get better statistics and feedback throughout the sprint.
@@ -76,13 +68,13 @@ Group meeting. Refactored our git process and reinforced our Zenhub process so t
 Finished setting up Firebase account and linking it to the app.
 
 ### 2/17/2020 (3 hours)
+Worked on actually getting firebase imported to our project and ran into several issues.
 
+### 2/19/2020 (6 hours)
+We had a lengthy voice chat group meeting where we reviewed and tested code and worked on solving the problem of getting the firebase packages imported properly.  These were finally resolved by Maz and we are now able to move forward on integrating authentication and database.
 
-
-
-# Sprint 2 End
-**Sprint 2 total hours: ?**
-
+### 2/21/2020 (4 hours)
+Worked mainly on user authentication and began work on database updates.
 
 
 
