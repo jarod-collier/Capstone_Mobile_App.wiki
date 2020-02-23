@@ -55,4 +55,7 @@ Group meeting reviewed pull requests and merged. Imported FireBase to the projec
 ### 2/22/2020 (5 hour)
 Fixed keyboard covering text input. Worked on figuring out the issue with the checkbox icons. Icons show but are not updating on Press.
 
-# Total: 64 hours
+### 2/23/2020 (5 hour)
+Linked Firebase Database to the App. Made sure everything runs together. Worked on the re-rendering issue for the checkboxs.
+
+# Total: 69 hours
