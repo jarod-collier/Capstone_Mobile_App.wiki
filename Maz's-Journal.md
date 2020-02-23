@@ -52,7 +52,7 @@ Android emulator finally works. Started working on issue #23.
 ### 2/19/2020 (3 hour)
 Group meeting reviewed pull requests and merged. Imported FireBase to the project. Worked with Jarod on the android vs. ios buttons issue.
 
-### 2/22/2020 (2 hour)
-Fixed keyboard covering text input. Worked on figuring out the issue with the checkbox icons.
+### 2/22/2020 (5 hour)
+Fixed keyboard covering text input. Worked on figuring out the issue with the checkbox icons. Icons show but are not updating on Press.
 
 # Total: 61 hours
