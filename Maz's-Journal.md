@@ -55,4 +55,4 @@ Group meeting reviewed pull requests and merged. Imported FireBase to the projec
 ### 2/22/2020 (5 hour)
 Fixed keyboard covering text input. Worked on figuring out the issue with the checkbox icons. Icons show but are not updating on Press.
 
-# Total: 61 hours
+# Total: 64 hours
