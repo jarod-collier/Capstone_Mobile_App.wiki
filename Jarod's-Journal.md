@@ -94,4 +94,8 @@ We met as a group and discussed how we want to move forward with different branc
 
 I went quite hard today and I wanted to fix the issue where the app wasn't quite looking as good on Android as it was on iOS. That turned into learning how we should platform-specific code. That wasn't too intense though and I soon became able to fix my initial problem of messing with the differences in UI. After talking with the team, we then decided that the changes I made were preferable and so I went and updated all of the other files to match the pattern that I had done. I also spent a lot of time working on reviewing GitHub pull requests and helping everyone with merging different branches together on Git.
 
-## Total: 69 hours
+### 2/22/2020 (1 hour)
+
+I worked with Maz to get the development branch up to date so that he could have the fresh working code to start on his next issue.
+
+## Total: 70 hours
