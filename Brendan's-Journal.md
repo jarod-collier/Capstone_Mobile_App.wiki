@@ -66,7 +66,6 @@ Group meeting. Refactored our git process and reinforced our Zenhub process so t
 
 ### 2/13/2020 (1 hours)
 Finished setting up Firebase account and linking it to the app.
-//46
 
 ### 2/17/2020 (3 hours)
 Worked on actually getting firebase imported to our project and ran into several issues.
@@ -75,8 +74,13 @@ Worked on actually getting firebase imported to our project and ran into several
 We had a lengthy voice chat group meeting where we reviewed and tested code and worked on solving the problem of getting the firebase packages imported properly.  These were finally resolved by Maz and we are now able to move forward on integrating authentication and database.
 
 ### 2/21/2020 (4 hours)
-Worked mainly on user authentication and began work on database updates.
+Worked mainly on user authentication and began research on database updates.
+//59
 
+### 2/23/2020 (6 hours)
+Finished code for user authentication.
+Users can now sign up, sign in and sign up anonymously.
+Added email formatting check, basic info validation and preliminary/temporary navigation upon success.
 
 
 # Total Hours: 59
