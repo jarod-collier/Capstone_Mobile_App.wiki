@@ -75,7 +75,6 @@ We had a lengthy voice chat group meeting where we reviewed and tested code and 
 
 ### 2/21/2020 (4 hours)
 Worked mainly on user authentication and began research on database updates.
-//59
 
 ### 2/23/2020 (6 hours)
 Finished code for user authentication.
@@ -83,4 +82,4 @@ Users can now sign up, sign in and sign up anonymously.
 Added email formatting check, basic info validation and preliminary/temporary navigation upon success.
 
 
-# Total Hours: 59
+# Total Hours: 65
