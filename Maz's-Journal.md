@@ -56,6 +56,6 @@ Group meeting reviewed pull requests and merged. Imported FireBase to the projec
 Fixed keyboard covering text input. Worked on figuring out the issue with the checkbox icons. Icons show but are not updating on Press.
 
 ### 2/23/2020 (8 hour)
-Linked Firebase Database to the App. Made sure everything runs together. Fixed the re-rendering issue for the checkboxes.
+Linked Firebase Database to the App. Made sure everything runs together. Fixed the re-rendering issue for the checkboxes. Edited the presentation slide, and added sprint 3 issues to ZenHub.
 
 # Total: 72 hours
