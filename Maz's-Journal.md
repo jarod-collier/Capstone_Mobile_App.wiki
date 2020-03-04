@@ -58,4 +58,7 @@ Fixed keyboard covering text input. Worked on figuring out the issue with the ch
 ### 2/23/2020 (8 hour)
 Linked Firebase Database to the App. Made sure everything runs together. Fixed the re-rendering issue for the checkboxes. Edited the presentation slide, and added sprint 3 issues to ZenHub.
 
-# Total: 72 hours
+### 2/22/2020 (1.5 hour)
+Made the post screen send the questions to the DB to start testing the main feed page.
+
+# Total: 73.5 hours
