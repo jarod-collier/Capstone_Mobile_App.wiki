@@ -98,8 +98,11 @@ I went quite hard today and I wanted to fix the issue where the app wasn't quite
 
 I worked with Maz to get the development branch up to date so that he could have the fresh working code to start on his next issue.
 
-### 2/23/20202 (6 hours)
+### 2/23/2020 (6 hours)
 
 Finished up everything we needed to get done for the presentation for sprint 2. I also updated everything on GitHub and made sure the master branch is up to date. We also made sure that the connections between app screens are how we would like them.
 
-## Total: 76 hours
+### 3/3/2020 (2 hours)
+Worked on the app with Maz to figure out how we want to create the main four pages that the user will see. I started looking into how we can create an "Instagram-like" navigation bar at the bottom of our app. 
+
+## Total: 78 hours
