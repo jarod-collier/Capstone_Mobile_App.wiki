@@ -105,4 +105,7 @@ Finished up everything we needed to get done for the presentation for sprint 2. 
 ### 3/3/2020 (2 hours)
 Worked on the app with Maz to figure out how we want to create the main four pages that the user will see. I started looking into how we can create an "Instagram-like" navigation bar at the bottom of our app. 
 
-## Total: 78 hours
+### 3/4/2020 (5 hours)
+I was able to get the bottom bar to show up on the phone and change the scenes between the pages we already have. I then wanted to see if I could get the bottom bar to have icons on it and that caused me much trouble. A lot of outdated examples on the internet made it quite hard.
+
+## Total: 83 hours
