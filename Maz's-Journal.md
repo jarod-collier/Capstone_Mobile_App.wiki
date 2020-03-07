@@ -64,4 +64,7 @@ Made the post screen send the questions to the DB to start testing the main feed
 ### 3/4/2020 (6 hour)
 Created the Main feed screen and it reads data from the DB and puts them in cards.
 
+### 3/6/2020 (4 hour)
+Tried to fix the icons issue. FontAwesome breaks the checkboxes.
+
 # Total: 79.5 hours
