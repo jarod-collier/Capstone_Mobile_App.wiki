@@ -67,4 +67,7 @@ Created the Main feed screen and it reads data from the DB and puts them in card
 ### 3/6/2020 (4 hour)
 Tried to fix the icons issue. FontAwesome breaks the checkboxes.
 
-# Total: 83.5 hours
+### 3/7/2020 (7 hour)
+Icons added to cards. Main Feed Screen done. Working on the loading screen to allow the retrieval of the data from the DB before rendering the main feed screen (having issues with re-rending).
+
+# Total: 90.5 hours
