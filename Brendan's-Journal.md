@@ -81,5 +81,19 @@ Finished code for user authentication.
 Users can now sign up, sign in and sign up anonymously.
 Added email formatting check, basic info validation and preliminary/temporary navigation upon success.
 
+***
 
-# Total Hours: 65
+### 2/26/2020 (4 hours)
+Researched and began work on DB getting/setting.
+
+### 2/28/2020 (2 hours)
+More Getting/setting work.
+
+### 3/7/2020 (4 hours)
+Ran into some weird behavior when getting and setting that put me back a while.
+
+### 3/8/2020 (3 hours)
+Decided to push full getting/setting functionality to next sprint and worked on security code generation to near-completion.
+
+
+# Total Hours: 78
