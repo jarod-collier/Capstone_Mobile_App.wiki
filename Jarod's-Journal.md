@@ -108,4 +108,7 @@ Worked on the app with Maz to figure out how we want to create the main four pag
 ### 3/4/2020 (5 hours)
 I was able to get the bottom bar to show up on the phone and change the scenes between the pages we already have. I then wanted to see if I could get the bottom bar to have icons on it and that caused me much trouble. A lot of outdated examples on the internet made it quite hard.
 
-## Total: 83 hours
+### 3/6/2020 (2 hours)
+I was able to get the icons library to be imported into the code using react-native-vector-icons. I now have to get it to mesh with the bottom bar.
+
+## Total: 85 hours
