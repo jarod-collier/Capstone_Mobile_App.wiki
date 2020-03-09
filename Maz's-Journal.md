@@ -16,58 +16,61 @@ Started creating the low fidelity prototype, 7 screens created.
 ### 1/23/2020 (1 hour)
 Created 3 more screens for the low fidelity prototype.
 
-### 1/25/2020 (2 hour)
+### 1/25/2020 (2 hours)
 Finished the last screen for the prototype. Created the storyboard. Added them to the feasibility report doc.
 
-### 1/26/2020 (4 hour)
+### 1/26/2020 (4 hours)
 Finished the storyboard, the system organization, and development parts of the feasibility report.
 
-### 1/29/2020 (1.5 hour)
+### 1/29/2020 (1.5 hours)
 Re-initialized the react-native project from the git repo, tested that it works. My laptop took longer than expected running the emulator. 
 
-### 2/2/2020 (8 hour)
+### 2/2/2020 (8 hours)
 Installed VSCode. I installed react-native, started a tutorial project but ran into simulation issues, kept working on solving them.
 
-### 2/3/2020 (7 hour)
+### 2/3/2020 (7 hours)
 Finished a basic login screen to test the functionality of the database, started UserType Screen. 
 
-### 2/4/2020 (4 hour)
+### 2/4/2020 (4 hours)
 Finished UserType Screen, PastorsSecurityCode Screen, UserSignUp Screen, PastorSignUp Screen. 
 
-### 2/9/2020 (2 hour)
+### 2/9/2020 (2 hours)
 Wrote my part of the sprint 1 report. Added issues for sprint 2. 
 
-### 2/13/2020 (4 hour)
+### 2/13/2020 (4 hours)
 Team meeting, rebuilding the project to fix navigation issues. Setup the project on the iMac for faster development.
 
-### 2/15/2020 (6 hour)
+### 2/15/2020 (6 hours)
 Downloaded android studio to run both environments. I had issues compiling on both the iMac for iOS and laptop for android. iOS fixed. Created a basic new post screen.
 
-### 2/16/2020 (5 hour)
+### 2/16/2020 (5 hours)
 Worked on fixing the android issues (not yet fixed) and finishing the basic new post screen (had issues with the checkboxes). created a pull request for the new screen.
 
-### 2/18/2020 (2 hour)
+### 2/18/2020 (2 hours)
 Android emulator finally works. Started working on issue #23.
 
-### 2/19/2020 (3 hour)
+### 2/19/2020 (3 hours)
 Group meeting reviewed pull requests and merged. Imported FireBase to the project. Worked with Jarod on the android vs. ios buttons issue.
 
-### 2/22/2020 (5 hour)
+### 2/22/2020 (5 hours)
 Fixed keyboard covering text input. Worked on figuring out the issue with the checkbox icons. Icons show but are not updating on Press.
 
-### 2/23/2020 (8 hour)
+### 2/23/2020 (8 hours)
 Linked Firebase Database to the App. Made sure everything runs together. Fixed the re-rendering issue for the checkboxes. Edited the presentation slide, and added sprint 3 issues to ZenHub.
 
-### 3/3/2020 (1.5 hour)
+### 3/3/2020 (1.5 hours)
 Made the post screen send the questions to the DB to start testing the main feed page.
 
-### 3/4/2020 (6 hour)
+### 3/4/2020 (6 hours)
 Created the Main feed screen and it reads data from the DB and puts them in cards.
 
-### 3/6/2020 (4 hour)
+### 3/6/2020 (4 hours)
 Tried to fix the icons issue. FontAwesome breaks the checkboxes.
 
-### 3/7/2020 (7 hour)
+### 3/7/2020 (7 hours)
 Icons added to cards. Main Feed Screen done. Working on the loading screen to allow the retrieval of the data from the DB before rendering the main feed screen (having issues with re-rending).
 
-# Total: 90.5 hours
+### 3/8/2020 (0.5 hour)
+prepared mainFeedScreen branch to be merged with the development branch. Wrote my sections of the sprint report. 
+
+# Total: 91 hours
