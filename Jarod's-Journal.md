@@ -111,4 +111,7 @@ I was able to get the bottom bar to show up on the phone and change the scenes b
 ### 3/6/2020 (2 hours)
 I was able to get the icons library to be imported into the code using react-native-vector-icons. I now have to get it to mesh with the bottom bar.
 
-## Total: 85 hours
+### 3/7/2020 (5 hours)
+I went over to Maz's and we were talking through the layout of the app and whether we should use classes or functions. Currently, we are using functions as it allows us to change pages easier. I got the bottom navigation bar to work and have icons and have tints.
+
+## Total: 90 hours
