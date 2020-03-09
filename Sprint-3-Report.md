@@ -14,7 +14,7 @@ Jarod’s intentions for Sprint 3 were to get the navigation bar for the app wor
 
 As for Mazen, the plan for Sprint 3 was to get the main feed screen finished, generate fake posts to test the main feed screen, and get the logo designed by our graphic designer. The fake posts needed to be generated first to make sure the main feed screen can retrieve the data from the database and put them into cards, then display them. A sketch of a possible logo needed to be sent to the graphic designer.
 
-Brendan:
+Brendan intended to get the main getting/setting functionality completed for this sprint so that we could get user setup fully functioning.  Additionally, he intended to complete the pastor’s security code generation and storage functionality.  
 
 ## Progress Reflection
 
@@ -22,7 +22,7 @@ To date, Jarod was able to get the bottom navigation bar working and create plac
 
 Mazen has created all the fake data needed using the new post screen which stores the data in the database. The main feed screen has been fully developed and is able to retrieve data from the database and place them in an array of cards to be displayed on the screen. The cards are fully developed with the icons and text that need to be there as they were shown in the prototype. The logo was developed with the graphic designer and received. It will be added to the app next sprint. 
 
-Brendan:
+Brendan was unfortunately unable to complete in full any of the things he set out to do for this sprint but made good progress on both issues as well as learned a few things. Progress includes researching and writing the getting/setting from the database but unfortunately, it is not fully functional.  Additional progress includes nearly all of the security code generation and authentication logic.
 
 
 ### Problems Encountered
@@ -31,7 +31,7 @@ Jarod had quite the issues trying to get the icons to show up in the navigation 
 
 Mazen had a lot of issues with the icons as well. Different online examples were attempted and they all failed. The icons were not recognized by the app and kept crashing it. Eventually, a previous method was used, from the checkboxes in sprint 2, and it fixed the issues. Another problem that Mazen had was that at the first render of the main feed screen it wouldn’t show any data, which was identified as the data wasn’t being pulled fast enough to show as the screen rendered. Several attempts to fix the issue were made, however, because we are not creating our screens as classes, it was hard to get the screen to re-render after the data had been fetched from the database. Mazen tried to add a loading screen until the data had been fetched, which worked when the data wasn’t fully ready yet, but the variable that tells the screen that the data is ready was hard to change state which would cause the screen to re-render. 
 
-Brendan:
+Along with several difficult bugs and hangups, the loss of a week for this sprint was a primary contributor to Brendan’s lack of measurable progress.  With the setbacks and lack of time, it was difficult to close out the issues for this sprint.  In addition, there were several issues with pulling data from firebase where it would get lost along the pipeline somewhere and diagnosing that issue was time consuming. 
 
 ## Projected Progress
 
@@ -39,11 +39,11 @@ In terms of what Jarod is looking to do in the next sprint, he wants to focus la
 
 Mazen will work on adding the logo to the app, fixing the loading issue in the main feed screen, and creating the user profile screen. The main focus now is to get the loading issue fixed. A possible solution is to convert all the screens to classes, however, that might create issues with the navigation. The logo addition should be fairly easy. As for the user profile screen, it needs the storing of the signup information to be done before Mazen can pull that data from the database and display it on the screen. 
 
-Brendan:
+Brendan is optimistic that the two tickets that had to be moved to the next sprint will be resolved in the first part of the next.  In addition, Brendan wishes to finalize a lot of the user information storage/retrieval for both regular, anonymous and pastor users.  In the next sprint, with more time and research from the past sprint, Brendan is hoping that the leftover tickets will be easily resolved and that he can move on to sprint 4 issues.
 
 ## Update of the burndown chart
 
-Our burndown chart this sprint looks rather bad as midterm week before spring break stressed all of us out. Then when we started working on the issues during spring break, they turned out to be quite difficult and we were not able to finish them and move them to the “closed” section until later in the week. We did not finish all of the story points that we wanted to this sprint as we had two issues that our team could not get to. Our burndown chart can be seen in Figure 1.
+Our burndown chart this sprint looks rather bad as midterms week before spring break stressed all of us out. Then when we started working on the issues during spring break, they turned out to be quite difficult and we were not able to finish them and move them to the “closed” section until later in the week. We did not finish all of the story points that we wanted to this sprint as we had two issues that our team could not get to. Our burndown chart can be seen in Figure 1.
 
 ![alt text](https://github.com/jarod-collier/capstone/blob/master/pictures_for_reports/sprint_3_burndown.png "Sprint 3 Burndown Chart")
 
