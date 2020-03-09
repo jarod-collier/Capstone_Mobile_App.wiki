@@ -1,4 +1,4 @@
-# Sprint 1 Report
+# Sprint 3 Report
 
 **Prepared by: Jarod Collier, Mazen Ashgar, and Brendan Cronan**
 
@@ -37,7 +37,7 @@ Brendan:
 
 In terms of what Jarod is looking to do in the next sprint, he wants to focus largely on the navigation between pages and making those other pages have their complete functionality. He will at least have 3 layers of nested navigation to make everything work smoothly. The login page will need to be a layer, the four main screens will each have their overarching layer of bottom navigation, and then there will need to be different layers of navigation based on the screen that the user is on. Jarod also plans to make the events and user-profile pages have complete functionality. 
 
-	Mazen will work on adding the logo to the app, fixing the loading issue in the main feed screen, and creating the user profile screen. The main focus now is to get the loading issue fixed. A possible solution is to convert all the screens to classes, however, that might create issues with the navigation. The logo addition should be fairly easy. As for the user profile screen, it needs the storing of the signup information to be done before Mazen can pull that data from the database and display it on the screen. 
+Mazen will work on adding the logo to the app, fixing the loading issue in the main feed screen, and creating the user profile screen. The main focus now is to get the loading issue fixed. A possible solution is to convert all the screens to classes, however, that might create issues with the navigation. The logo addition should be fairly easy. As for the user profile screen, it needs the storing of the signup information to be done before Mazen can pull that data from the database and display it on the screen. 
 
 Brendan:
 
