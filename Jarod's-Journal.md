@@ -114,4 +114,7 @@ I was able to get the icons library to be imported into the code using react-nat
 ### 3/7/2020 (5 hours)
 I went over to Maz's and we were talking through the layout of the app and whether we should use classes or functions. Currently, we are using functions as it allows us to change pages easier. I got the bottom navigation bar to work and have icons and have tints.
 
-## Total: 90 hours
+### 3/8/2020 (3 hours)
+I finished up some coding and experimenting with some nested coding. I also wrote the sprint 3 report and got everything updated on GitHub with merging branches and posting the report.
+
+## Total: 93 hours
