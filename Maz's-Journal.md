@@ -71,6 +71,9 @@ Tried to fix the icons issue. FontAwesome breaks the checkboxes.
 Icons added to cards. Main Feed Screen done. Working on the loading screen to allow the retrieval of the data from the DB before rendering the main feed screen (having issues with re-rending).
 
 ### 3/8/2020 (0.5 hour)
-prepared mainFeedScreen branch to be merged with the development branch. Wrote my sections of the sprint report. 
+prepared mainFeedScreen branch to be merged with the development branch. Wrote my sections of the sprint report.
 
-# Total: 91 hours
+### 3/9/2020 (5 hours)
+Issues accord after merging with the mainFeedScreen. Tried to fix them. (the screen will wait for the data from the DB but the screen wont render now). 
+
+# Total: 96 hours
