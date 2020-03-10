@@ -117,4 +117,7 @@ I went over to Maz's and we were talking through the layout of the app and wheth
 ### 3/8/2020 (3 hours)
 I finished up some coding and experimenting with some nested coding. I also wrote the sprint 3 report and got everything updated on GitHub with merging branches and posting the report.
 
-## Total: 93 hours
+### 3/9/2020 (4.5 hours)
+After merging everything last night, I wanted to run the code today with Maz's changes to see what is going on with his cards on the main feed and how it meshed with my navigation stuff. Turns out that Maz and I found a threading issue and so we spent quite some time trying to figure out how the database was being accessed and in what order. We eventually found a decent solution that provided us stable results and now we are both going back to our own issues.
+
+## Total: 97.5 hours
