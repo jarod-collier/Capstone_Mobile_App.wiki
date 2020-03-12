@@ -120,4 +120,7 @@ I finished up some coding and experimenting with some nested coding. I also wrot
 ### 3/9/2020 (4.5 hours)
 After merging everything last night, I wanted to run the code today with Maz's changes to see what is going on with his cards on the main feed and how it meshed with my navigation stuff. Turns out that Maz and I found a threading issue and so we spent quite some time trying to figure out how the database was being accessed and in what order. We eventually found a decent solution that provided us stable results and now we are both going back to our own issues.
 
-## Total: 97.5 hours
+### 3/11/2020 (2 hours)
+I was able to get the nested navigation to work on the app. We now start with Stacks of screens and then move to a bottom tab bar style navigation.
+
+## Total: 99.5 hours
