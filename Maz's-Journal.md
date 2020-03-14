@@ -76,4 +76,7 @@ prepared mainFeedScreen branch to be merged with the development branch. Wrote m
 ### 3/9/2020 (5 hours)
 Issues accord after merging with the mainFeedScreen. Tried to fix them. (the screen will wait for the data from the DB but the screen wont render now). 
 
-# Total: 96 hours
+### 3/13/2020 (3 hours)
+pulled new updates and had to deal with merging issues. Fixed the loading issue. Added the logo to the app.
+
+# Total: 99 hours
