@@ -123,4 +123,7 @@ After merging everything last night, I wanted to run the code today with Maz's c
 ### 3/11/2020 (2 hours)
 I was able to get the nested navigation to work on the app. We now start with Stacks of screens and then move to a bottom tab bar style navigation.
 
-## Total: 99.5 hours
+### 3/13/2020 (1 hour)
+I took what I had in the footer branch and I merged it into development. I also made sure that everything was up to date with npm and that it would be easily accessible for everyone.
+
+## Total: 100.5 hours
