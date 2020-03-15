@@ -79,4 +79,7 @@ Issues accord after merging with the mainFeedScreen. Tried to fix them. (the scr
 ### 3/13/2020 (3 hours)
 pulled new updates and had to deal with merging issues. Fixed the loading issue. Added the logo to the app.
 
-# Total: 99 hours
+### 3/14/2020 (3 hours)
+Added refresh feature to the main feed screen and cleaned up the code.
+
+# Total: 102 hours
