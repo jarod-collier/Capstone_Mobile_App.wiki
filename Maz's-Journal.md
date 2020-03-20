@@ -82,4 +82,7 @@ pulled new updates and had to deal with merging issues. Fixed the loading issue.
 ### 3/14/2020 (3 hours)
 Added refresh feature to the main feed screen and cleaned up the code.
 
-# Total: 102 hours
+### 3/19/2020 (7 hours)
+Stored user info from the sign up screen. Generated a random security code for every pastor on signs up. Events screen renders an "Add event" button" only if the user is a pastor.
+
+# Total: 109 hours
