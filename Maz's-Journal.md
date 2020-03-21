@@ -85,4 +85,7 @@ Added refresh feature to the main feed screen and cleaned up the code.
 ### 3/19/2020 (7 hours)
 Stored user info from the sign up screen. Generated a random security code for every pastor on signs up. Events screen renders an "Add event" button" only if the user is a pastor.
 
-# Total: 109 hours
+### 3/20/2020 (6 hours)
+Finished the add event screen and got the events screen to render cards with the events in the DB.
+
+# Total: 115 hours
