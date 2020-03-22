@@ -129,4 +129,7 @@ I took what I had in the footer branch and I merged it into development. I also 
 ### 3/15/2020 (1 hour)
 I talked with Maz about how we would like to handle the database information and different issues for the sprint. We had to reallocate the issues.
 
-## Total: 101.5 hours
+### 3/22/2020 (6.5 hours)
+I finished my issues for this sprint by completing some of the functionality for the new post screen. I also figured out how to make it so that each screen now knows whether it is in focus or not. Then I worked on the report for the rest of the day.
+
+## Total: 107.5 hours
