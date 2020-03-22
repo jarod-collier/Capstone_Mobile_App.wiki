@@ -88,4 +88,7 @@ Stored user info from the sign up screen. Generated a random security code for e
 ### 3/20/2020 (6 hours)
 Finished the add event screen and got the events screen to render cards with the events in the DB.
 
-# Total: 115 hours
+### 3/21/2020 (4 hours)
+Created a basic user profile screen. The screen will look different for a normal user and a pastor user. Needs to be connected to the DB now.
+
+# Total: 119 hours
