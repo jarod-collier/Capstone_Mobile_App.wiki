@@ -132,4 +132,4 @@ I talked with Maz about how we would like to handle the database information and
 ### 3/22/2020 (6.5 hours)
 I finished my issues for this sprint by completing some of the functionality for the new post screen. I also figured out how to make it so that each screen now knows whether it is in focus or not. Then I worked on the report for the rest of the day.
 
-## Total: 107.5 hours
+## Total: 108 hours
