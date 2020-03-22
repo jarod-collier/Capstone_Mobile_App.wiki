@@ -126,4 +126,7 @@ I was able to get the nested navigation to work on the app. We now start with St
 ### 3/13/2020 (1 hour)
 I took what I had in the footer branch and I merged it into development. I also made sure that everything was up to date with npm and that it would be easily accessible for everyone.
 
-## Total: 100.5 hours
+### 3/15/2020 (1 hour)
+I talked with Maz about how we would like to handle the database information and different issues for the sprint. We had to reallocate the issues.
+
+## Total: 101.5 hours
