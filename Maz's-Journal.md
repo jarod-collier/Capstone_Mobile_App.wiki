@@ -83,7 +83,7 @@ pulled new updates and had to deal with merging issues. Fixed the loading issue.
 Added refresh feature to the main feed screen and cleaned up the code.
 
 ### 3/19/2020 (7 hours)
-Stored user info from the sign up screen. Generated a random security code for every pastor on signs up. Events screen renders an "Add event" button" only if the user is a pastor.
+Stored user info from the sign-up screen. Generated a random security code for every pastor on signs up. Events screen renders an "Add event" button" only if the user is a pastor.
 
 ### 3/20/2020 (6 hours)
 Finished the add event screen and got the events screen to render cards with the events in the DB.
@@ -91,4 +91,7 @@ Finished the add event screen and got the events screen to render cards with the
 ### 3/21/2020 (4 hours)
 Created a basic user profile screen. The screen will look different for a normal user and a pastor user. Needs to be connected to the DB now.
 
-# Total: 119 hours
+### 3/22/2020 (1 hours)
+Connected the profile screen to the DB. The screen looks different for different user types.
+
+# Total: 120 hours
