@@ -12,7 +12,7 @@ In this report, we describe the intended progress, progress reflection, and prob
 
 Jarod’s intentions for Sprint 4 were to ensure that the navigation within the app would flow seamlessly so that Curious Minds would start to feel like a real app. He wanted to mirror Instagram’s set up as much as possible as their app is widely loved. To get to that point meant that Jarod intended to learn how to nest navigation using React Native so that there could be multiple levels of transitions. Jarod also had a goal to make each of the screens work as well.
 
-As for Mazen, the plan for Sprint 3 was to
+As for Mazen, the plan for Sprint 4 was to finish developing the reminder screens from the low fidelity prototype. The screens to be developed are events, add event, profile, and post thread. For the events screen, add event would have to be developed and linked to the database first. Then connecting the events screen to read events data from the database. As for the profile screen, the sign-up screen needed to be linked to the database before fetching the data when the profile screen renders. The main feed screen needed to be delayed to allow the posts data to be fetched from the database before rendering. Finally, the logo was received from the graphic designer and needed to be added to the app.   
 
 Brendan intended t
 
@@ -20,7 +20,7 @@ Brendan intended t
 
 To date, Jarod did figure out how to get nested navigation to work. The app now allows for multiple different routes to take place. If the user provides the correct username and password (functionality created by Mazen), then the app will route to the app’s main screen that has the four tabs at the bottom. If it is the user’s first time on the app, then they will have to go through the signup process, which is multiple screens, and then once they click the “signup” button, they will be brought to the app’s main screen. Jarod also figured out how to make it so that the screens knew whether they were currently in use or not. React Native uses the terms “focused” and “blurred” for whether the user is on that current screen. This is useful for many reasons, but the main one that Jarod worked on was that when a user adds a new post, the information and checkboxes that they chose for that post now do not stay there if the user navigates back to the new post screen. 
 
-Mazen has created all t
+Mazen has added the logo to the app. Fixed the delay issue in the main feed screen to allow the data in the database to be fetched before rendering. He also added a refresh functionality to the main feed screen. The events screen was developed, with an add event button being visible only to pastor users, as well as the add event screen. Mazen had to complete the user sign-up process to store users' information in the database before developing the profile screen for the screen to have the current user's information displayed. 
 
 Brendan was 
 
@@ -28,7 +28,7 @@ Brendan was
 
 Jarod seemed to run into more walls when it came to making the nested navigation work. There were a whole bunch of examples that were using an old version of React Native’s “React Navigation” library. To add to the issues, the error messages that the phone emulator would give back would be very generic and it was quite tedious to track down how to get the “React Navigation” library to work. Jarod eventually found a nice link on React Native’s docks that spoke exactly about upgrading from version 4.X to 5.X. He ran into more versioning issues later on as well but using the website he was able to figure out how to handle the issues substantially faster.
 
-Mazen had a 
+Mazen had problems with the screens rendering before the data is fetched from the database, which would render nothing. the issue was that the program was working concurrently where it would call the read from database function and render the screen at the same time. Mazen learned that react native has "async" functions which add a promise that it would wait for that specific function to return first before moving on with the rest of the code, which he implemented on the screens that fetch data from the database. He also had a delay in developing the profile screen because the user information was not stored in the database. 
 
 Brendan 
 
@@ -36,7 +36,7 @@ Brendan
 
 In terms of what Jarod is looking to do in the next sprint, he plans to work closely with Mazen to create the functionality of multi-leveled threads for the questions. The goal is that the main feed will only show a preview of the question, similar to an email on someone’s phone, and then once the user clicks on it then it will take them to a screen that focuses only on that question. Jarod also wants to make the icons on the main feed go to different screens that will allow the user to perform the requested function. He also intends to add some color to the app to make it look nicer.
 
-Mazen will work on adding 
+Mazen will work on developing the post thread screen and allow comments on the questions and keep track of them. He also intends to continue working on the main feed screen with Jarod to have its full functionality. The main feed screen has icons and cards that are clickable, however, as of now clicking them only sends an alert to the user. Moreover, he aims to validate pastor security codes before allowing a pastor to sign-up. 
 
 Brendan
 
@@ -60,6 +60,7 @@ The issues that have been created for Sprint 5 are:
 7. Track a user's activity
 8. Link the posts anonymous or pastor only settings to the card
 9. Add screens for each of the cards icons
+10. validate pastor security code before sign-up
 
 ## Teamwork Reflections
 
