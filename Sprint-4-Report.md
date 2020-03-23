@@ -14,7 +14,7 @@ Jarod’s intentions for Sprint 4 were to ensure that the navigation within the 
 
 As for Mazen, the plan for Sprint 4 was to finish developing the reminder screens from the low fidelity prototype. The screens to be developed are events, add event, profile, and post thread. For the events screen, add event would have to be developed and linked to the database first. Then connecting the events screen to read events data from the database. As for the profile screen, the sign-up screen needed to be linked to the database before fetching the data when the profile screen renders. The main feed screen needed to be delayed to allow the posts data to be fetched from the database before rendering. Finally, the logo was received from the graphic designer and needed to be added to the app.   
 
-Brendan intended t
+Brendan intended to finalize the implementation of the user profile in the database.  Trying to ensure that the information could be easily pulled/pushed to the database and that user sign-in data persisted across the app's pages.  In addition, The sign in and sign up functionality was intended to be refactored now that the screen navigation is fully functional.
 
 ## Progress Reflection
 
@@ -22,7 +22,7 @@ To date, Jarod did figure out how to get nested navigation to work. The app now 
 
 Mazen has added the logo to the app. Fixed the delay issue in the main feed screen to allow the data in the database to be fetched before rendering. He also added a refresh functionality to the main feed screen. The events screen was developed, with an add event button being visible only to pastor users, as well as the add event screen. Mazen had to complete the user sign-up process to store users' information in the database before developing the profile screen for the screen to have the current user's information displayed. 
 
-Brendan was 
+Brendan was able to finish all of the tasks he set out to do.  The user profile information was correctly stored and retrieved while the actual user information was made to be persistent outside just the sign-in page.  Additionally, now that other tasks have been completed relating to navigation, he was able to insert the sign-in/sign-up logic to be fully functional within the context of the app.  
 
 ## Problems Encountered
 
@@ -30,7 +30,7 @@ Jarod seemed to run into more walls when it came to making the nested navigation
 
 Mazen had problems with the screens rendering before the data is fetched from the database, which would render nothing. the issue was that the program was working concurrently where it would call the read from database function and render the screen at the same time. Mazen learned that react native has "async" functions which add a promise that it would wait for that specific function to return first before moving on with the rest of the code, which he implemented on the screens that fetch data from the database. He also had a delay in developing the profile screen because the user information was not stored in the database. 
 
-Brendan 
+Brendan ran into a few problems with trying to ensure that signing in unsuccessfully would not overwrite the information anyways but with some collaboration, it was figured out shortly.  Other than that, it was mostly researching the proper ways to do store user data and to make the user data global.
 
 ## Projected Progress
 
@@ -38,7 +38,7 @@ In terms of what Jarod is looking to do in the next sprint, he plans to work clo
 
 Mazen will work on developing the post thread screen and allow comments on the questions and keep track of them. He also intends to continue working on the main feed screen with Jarod to have its full functionality. The main feed screen has icons and cards that are clickable, however, as of now clicking them only sends an alert to the user. Moreover, he aims to validate pastor security codes before allowing a pastor to sign-up. 
 
-Brendan
+Brendan intends to continue linking the database with the app and adding a forgot password functionality to the app.  Additionally, adding user data tracking and information to their profile will be a major factor in the upcoming sprint.  This will likely deal with several linked systems and must be designed carefully so it can flow smoothly with each component part. 
 
 ## Update of the burndown chart
 
