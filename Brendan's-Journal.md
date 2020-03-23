@@ -95,5 +95,18 @@ Ran into some weird behavior when getting and setting that put me back a while.
 ### 3/8/2020 (3 hours)
 Decided to push full getting/setting functionality to next sprint and worked on security code generation to near-completion.
 
+***
 
-# Total Hours: 78
+### 3/14/2020 (2 hours)
+Mostly research on how to link DB entries to user accounts.  Also researched the use of global fields in react-native.
+
+### 3/15/2020 (4 hours)
+Worked on the aforementioned task.  Ran into some trouble with user account generation and storing that in the global field.
+
+### 3/17/2020 (5 hours)
+Finished up the last bits of the user profile code and squashed some bugs.
+
+### 3/18/2020 (3 hours)
+Pushed the code and worked with the team to fix some more subtle errors in the user profile update system.
+
+# Total Hours: 92
