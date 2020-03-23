@@ -91,7 +91,7 @@ Finished the add event screen and got the events screen to render cards with the
 ### 3/21/2020 (4 hours)
 Created a basic user profile screen. The screen will look different for a normal user and a pastor user. Needs to be connected to the DB now.
 
-### 3/22/2020 (1 hours)
-Connected the profile screen to the DB. The screen looks different for different user types.
+### 3/22/2020 (2 hours)
+Connected the profile screen to the DB. The screen looks different for different user types. Wrote my sections of the sprint 4 report.
 
-# Total: 120 hours
+# Total: 121 hours
