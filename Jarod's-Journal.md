@@ -132,4 +132,7 @@ I talked with Maz about how we would like to handle the database information and
 ### 3/22/2020 (6.5 hours)
 I finished my issues for this sprint by completing some of the functionality for the new post screen. I also figured out how to make it so that each screen now knows whether it is in focus or not. Then I worked on the report for the rest of the day.
 
-## Total: 108 hours
+### 3/26/2020 (3.5 hours)
+I was able to figure out how to make it so that there was no more back button at the top of the app. I also started making the app look nicer and I am adding some color all around.
+
+## Total: 111.5 hours
