@@ -94,4 +94,7 @@ Created a basic user profile screen. The screen will look different for a normal
 ### 3/22/2020 (2 hours)
 Connected the profile screen to the DB. The screen looks different for different user types. Wrote my sections of the sprint 4 report.
 
-# Total: 121 hours
+### 3/26/2020 (1 hour)
+created a function to validate pastor security code when a new pastor tries to sign up.
+
+# Total: 122 hours
