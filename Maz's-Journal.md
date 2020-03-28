@@ -97,4 +97,7 @@ Connected the profile screen to the DB. The screen looks different for different
 ### 3/26/2020 (1 hour)
 created a function to validate pastor security code when a new pastor tries to sign up.
 
-# Total: 122 hours
+### 3/27/2020 (7 hours)
+Error checked the pastor's security code validation. Added the thread screen, users can comment on posts (comments don't render yet).
+
+# Total: 129 hours
