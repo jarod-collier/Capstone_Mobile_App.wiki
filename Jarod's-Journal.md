@@ -135,4 +135,7 @@ I finished my issues for this sprint by completing some of the functionality for
 ### 3/26/2020 (3.5 hours)
 I was able to figure out how to make it so that there was no more back button at the top of the app. I also started making the app look nicer and I am adding some color all around.
 
-## Total: 111.5 hours
+### 3/27/2020 (3 hours)
+It took a second to get the nested navigators to talk to each other and all share the same theme. In the same sense as to why I didn't want to just hardcode the values in there in case we changed our color, I wanted to make it so that the color transfers smoothly everywhere and now there is color at the top of the bar.
+
+## Total: 114.5 hours
