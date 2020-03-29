@@ -100,4 +100,7 @@ created a function to validate pastor security code when a new pastor tries to s
 ### 3/27/2020 (7 hours)
 Error checked the pastor's security code validation. Added the thread screen, users can comment on posts (comments don't render yet).
 
-# Total: 129 hours
+### 3/28/2020 (2 hours)
+Finished the thread screen and added the comments as cards
+
+# Total: 131 hours
