@@ -101,6 +101,9 @@ created a function to validate pastor security code when a new pastor tries to s
 Error checked the pastor's security code validation. Added the thread screen, users can comment on posts (comments don't render yet).
 
 ### 3/28/2020 (2 hours)
-Finished the thread screen and added the comments as cards
+Finished the thread screen and added the comments as cards.
 
-# Total: 131 hours
+### 3/29/2020 (3 hours)
+implemented the anonymous and pastor only functionality in the threads and posts. Fixed the repeated loading issue on the events screen.
+
+# Total: 134 hours
