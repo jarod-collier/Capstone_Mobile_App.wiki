@@ -109,4 +109,17 @@ Finished up the last bits of the user profile code and squashed some bugs.
 ### 3/18/2020 (3 hours)
 Pushed the code and worked with the team to fix some more subtle errors in the user profile update system.
 
-# Total Hours: 92
+### 3/25/2020 (3 hours)
+Did some research on how to reset passwords.
+
+### 3/27/2020 (2 hours)
+Wrote the first part of the reset passwords code.
+
+### 3/28/2020 (5 hours)
+Squashed some bugs and finished reset passwords.
+
+### 3/29/2020 (2 hours)
+Did some research into user activity tracking.
+
+
+# Total Hours: 104
