@@ -106,4 +106,7 @@ Finished the thread screen and added the comments as cards.
 ### 3/29/2020 (3 hours)
 implemented the anonymous and pastor only functionality in the threads and posts. Fixed the repeated loading issue on the events screen.
 
-# Total: 134 hours
+### 3/31/2020 (3 hours)
+implemented a function to validate usernames upon sign-up so each user will have a unique username. fixed the issue of users cannot comment on their own posts if the pastor-only option was selected on a new post.
+
+# Total: 137 hours
