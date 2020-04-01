@@ -109,4 +109,7 @@ implemented the anonymous and pastor only functionality in the threads and posts
 ### 3/31/2020 (6 hours)
 implemented a function to validate usernames upon sign-up so each user will have a unique username. fixed the issue of users cannot comment on their own posts if the pastor-only option was selected on a new post. Added delete account and sign out functionality to the profile screen.
 
-# Total: 140 hours
+### 4/1/2020 (1 hour)
+Added the logo as a header instead of the text 'Main'.
+
+# Total: 141 hours
