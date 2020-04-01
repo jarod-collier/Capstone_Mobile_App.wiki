@@ -138,4 +138,7 @@ I was able to figure out how to make it so that there was no more back button at
 ### 3/27/2020 (3 hours)
 It took a second to get the nested navigators to talk to each other and all share the same theme. In the same sense as to why I didn't want to just hardcode the values in there in case we changed our color, I wanted to make it so that the color transfers smoothly everywhere and now there is color at the top of the bar.
 
-## Total: 114.5 hours
+### 3/31/2020 (6 hours)
+I fixed some of the navigation issues on the new thread screen. It now will refresh and get rid of the old comments when you navigate back to the home screen and then back to any new thread. The text will not stay in the box after you press "post". I added another nested navigator so that the thread screen will now have a tab navigator at the bottom. I figured out how to get a button on the top of the header.
+
+## Total: 120.5 hours
