@@ -141,4 +141,7 @@ It took a second to get the nested navigators to talk to each other and all shar
 ### 3/31/2020 (6 hours)
 I fixed some of the navigation issues on the new thread screen. It now will refresh and get rid of the old comments when you navigate back to the home screen and then back to any new thread. The text will not stay in the box after you press "post". I added another nested navigator so that the thread screen will now have a tab navigator at the bottom. I figured out how to get a button on the top of the header.
 
-## Total: 120.5 hours
+### 4/1/2020 (3.5 hours)
+I made it so now all of the text inputs across the app will have their information cleared when that screen is no longer in focus. I also put the logo on top of all of the screens.
+
+## Total: 124 hours
