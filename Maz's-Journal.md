@@ -112,4 +112,7 @@ implemented a function to validate usernames upon sign-up so each user will have
 ### 4/1/2020 (1 hour)
 Added the logo as a header instead of the text 'Main'.
 
-# Total: 141 hours
+### 4/4/2020 (2 hour)
+Fixed header colors, style, and profile screen test alignment. Waiting on other issues to be pushed to do the finishing touches.
+
+# Total: 143 hours
