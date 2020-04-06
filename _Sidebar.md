@@ -10,6 +10,7 @@ Deliverables
 * [Sprint 2 Presentation](https://github.com/jarod-collier/capstone/wiki/Sprint-2-Presentation)
 * [Sprint 3 Report](https://github.com/jarod-collier/capstone/wiki/Sprint-3-Report)
 * [Sprint 4 Report](https://github.com/jarod-collier/capstone/wiki/Sprint-4-Report)
+* [Sprint 5 Presentation](https://github.com/jarod-collier/capstone/wiki/Sprint-5-Presentation)
 
 Journals
 * [Jarod's Journal](https://github.com/jarod-collier/capstone/wiki/Jarod's-Journal)
