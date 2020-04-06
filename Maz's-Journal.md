@@ -115,4 +115,7 @@ Added the logo as a header instead of the text 'Main'.
 ### 4/4/2020 (2 hour)
 Fixed header colors, style, and profile screen test alignment. Waiting on other issues to be pushed to do the finishing touches.
 
-# Total: 143 hours
+### 4/5/2020 (4 hour)
+Fixed merging issues. Updated profile screen to fetch user post and comment numbers.
+
+# Total: 147 hours
