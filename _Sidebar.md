@@ -7,7 +7,7 @@ Deliverables
 * [Feasibility Report](https://github.com/jarod-collier/capstone/wiki/Feasibility-Report)
 * [Feasibility Report Presentation](https://github.com/jarod-collier/capstone/wiki/Feasibility-Report-Presentation-Link)
 * [Sprint 1 Report](https://github.com/jarod-collier/capstone/wiki/Sprint-1-Report)
-* [Sprint 2 Presentation](https://github.com/jarod-collier/capstone/wiki/https://github.com/jarod-collier/capstone/wiki/Sprint-2-Presentation)
+* [Sprint 2 Presentation](https://github.com/jarod-collier/capstone/wiki/Sprint-2-Presentation)
 * [Sprint 3 Report](https://github.com/jarod-collier/capstone/wiki/Sprint-3-Report)
 * [Sprint 4 Report](https://github.com/jarod-collier/capstone/wiki/Sprint-4-Report)
 
