@@ -1,1 +1,1 @@
-* [Sprint 2 Presentation](https://github.com/jarod-collier/capstone/wiki/Sprint-2-Presentation)
+https://docs.google.com/presentation/d/1Z-2pXEcm8AMRnsiRhCjZe9O2Yup8kF44bDGZGXhMGT4/edit?usp=sharing
