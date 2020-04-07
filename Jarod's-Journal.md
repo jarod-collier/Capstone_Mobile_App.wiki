@@ -147,4 +147,7 @@ I made it so now all of the text inputs across the app will have their informati
 ### 4/2/2020 (5 hours)
 I styled most of the app and changed the colors everywhere. There appeared to be many layers on top of each other and so it took some time reconfiguring everything to make it all flow smoothly. I changed input boxes to have a style as well and I updated the bottom tab bar to have some color. I think the app looks much more sleek and I would gladly show it off.
 
-## Total: 129 hours
+### 4/5/2020 (2 hours)
+I spent some time with Maz working out Git merge issues and then creating issues for the last sprint.
+
+## Total: 131 hours
