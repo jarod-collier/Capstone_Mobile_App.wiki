@@ -136,4 +136,4 @@ Struggled with version management and one or two more bugs before finalizing all
 ### 4/6/2020 (1 hours)
 Wrote slides for presentation and did peer evals.
 
-# Total Hours: 118
+# Total Hours: 119
