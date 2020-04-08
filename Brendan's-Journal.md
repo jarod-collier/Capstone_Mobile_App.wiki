@@ -121,5 +121,19 @@ Squashed some bugs and finished reset passwords.
 ### 3/29/2020 (2 hours)
 Did some research into user activity tracking.
 
+### 4/1/2020 (2 hours)
+Added an alert system to the forgot password screen to confirm the sending of the email.
 
-# Total Hours: 104
+### 4/3/2020 (6 hours)
+Wrote most of the user data tracking and updating profile code.
+
+### 4/4/2020 (4 hours)
+Finished user data tracking and spent a couple hours debugging and tweaking code.
+
+### 4/5/2020 (2 hours)
+Struggled with version management and one or two more bugs before finalizing all of the code for this sprint.
+
+### 4/6/2020 (1 hours)
+Wrote slides for presentation and did peer evals.
+
+# Total Hours: 118
