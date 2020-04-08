@@ -150,4 +150,7 @@ I styled most of the app and changed the colors everywhere. There appeared to be
 ### 4/5/2020 (2 hours)
 I spent some time with Maz working out Git merge issues and then creating issues for the last sprint.
 
-## Total: 131 hours
+### 4/6/2020 (2 hours)
+I finished editing the presentation and getting the necessary pictures in there after the sprint closed.
+
+## Total: 133 hours
