@@ -153,4 +153,7 @@ I spent some time with Maz working out Git merge issues and then creating issues
 ### 4/6/2020 (2 hours)
 I finished editing the presentation and getting the necessary pictures in there after the sprint closed.
 
-## Total: 133 hours
+### 4/8/2020 (2.5 hours)
+I had to resolve another git issue where the code was not pushed into master. Then I started working on the final deliverables, such as the poster currently.
+
+## Total: 135.5 hours
