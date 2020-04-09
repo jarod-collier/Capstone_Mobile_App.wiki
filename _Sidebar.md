@@ -1,6 +1,7 @@
 Home
 
 Final Deliverables
+* [Final Poster](https://github.com/jarod-collier/capstone/wiki/Final-Poster
 
 Deliverables
 * [Prospectus](https://github.com/jarod-collier/capstone/wiki/Prospectus)
