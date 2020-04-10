@@ -118,4 +118,7 @@ Fixed header colors, style, and profile screen test alignment. Waiting on other 
 ### 4/5/2020 (4 hour)
 Fixed merging issues. Updated profile screen to fetch user post and comment numbers.
 
-# Total: 147 hours
+### 4/9/2020 (6 hour)
+Fixed About me in profile screen. Added like functionality.
+
+# Total: 153 hours
