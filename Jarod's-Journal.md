@@ -156,4 +156,7 @@ I finished editing the presentation and getting the necessary pictures in there 
 ### 4/8/2020 (2.5 hours)
 I had to resolve another git issue where the code was not pushed into master. Then I started working on the final deliverables, such as the poster currently.
 
-## Total: 135.5 hours
+### 4/9/2020 (3 hours)
+I finished the poster and so I went to the next issue on the checklist and created the Google Meet meeting. I then started working on the abstract.
+
+## Total: 139.5 hours
