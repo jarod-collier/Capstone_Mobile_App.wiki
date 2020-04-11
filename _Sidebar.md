@@ -2,6 +2,7 @@ Home
 
 Final Deliverables
 * [Final Poster](https://github.com/jarod-collier/capstone/wiki/Final-Poster)
+* [Lightning Talk](https://github.com/jarod-collier/capstone/wiki/Lightning-Talk)
 
 Deliverables
 * [Prospectus](https://github.com/jarod-collier/capstone/wiki/Prospectus)
