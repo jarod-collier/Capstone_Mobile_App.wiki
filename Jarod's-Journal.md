@@ -159,4 +159,7 @@ I had to resolve another git issue where the code was not pushed into master. Th
 ### 4/9/2020 (3 hours)
 I finished the poster and so I went to the next issue on the checklist and created the Google Meet meeting. I then started working on the abstract.
 
-## Total: 139.5 hours
+### 4/10/2020 (3 hours)
+I finished the abstract, turned it in, and then I started looking into how to do the lightning talk. This entailed first looking at the example slides and then looking into how I can record my screen while also capture audio at the same time. I ended up going with and installing OBS Studio. I was able to finish the slides and I'll record it tomorrow.
+
+## Total: 142.5 hours
