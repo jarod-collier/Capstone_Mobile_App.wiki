@@ -162,4 +162,7 @@ I finished the poster and so I went to the next issue on the checklist and creat
 ### 4/10/2020 (3 hours)
 I finished the abstract, turned it in, and then I started looking into how to do the lightning talk. This entailed first looking at the example slides and then looking into how I can record my screen while also capture audio at the same time. I ended up going with and installing OBS Studio. I was able to finish the slides and I'll record it tomorrow.
 
-## Total: 142.5 hours
+### 4/11/2020 (2.5 hours)
+It took me some time to get a good recording in and then I had to mess with the way that OBS Studio saved the file and it was a pain. But I got everything that is needed to be on the Wiki for next week Wednesday up there and done.
+
+## Total: 145 hours
