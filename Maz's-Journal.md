@@ -121,4 +121,7 @@ Fixed merging issues. Updated profile screen to fetch user post and comment numb
 ### 4/9/2020 (6 hour)
 Fixed About me in profile screen. Added like functionality.
 
-# Total: 153 hours
+### 4/12/2020 (8 hour)
+Added report functionality. Added reset password from profile screen. Started adding "Add event to calendar".
+
+# Total: 161 hours
