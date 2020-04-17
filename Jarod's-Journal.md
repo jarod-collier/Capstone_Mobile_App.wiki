@@ -165,4 +165,7 @@ I finished the abstract, turned it in, and then I started looking into how to do
 ### 4/11/2020 (2.5 hours)
 It took me some time to get a good recording in and then I had to mess with the way that OBS Studio saved the file and it was a pain. But I got everything that is needed to be on the Wiki for next week Wednesday up there and done.
 
-## Total: 145 hours
+### 4/16/2020 (12 hours)
+I spent the day switching all of the screens from functions to classes so that we could handle using state better. I also tried to make sure that each screen would run and navigate before I finished.
+
+## Total: 157 hours
