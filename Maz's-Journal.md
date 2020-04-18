@@ -124,4 +124,7 @@ Fixed About me in profile screen. Added like functionality.
 ### 4/11/2020 (8 hour)
 Added report functionality. Added reset password from profile screen. Started adding "Add event to calendar".
 
-# Total: 161 hours
+### 4/17/2020 (10 hour)
+Refactored all the screens to work with classes. Got rid of unused/commented code. Fixed code styling issues.
+
+# Total: 171 hours
