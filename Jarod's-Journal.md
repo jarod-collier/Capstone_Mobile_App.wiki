@@ -171,4 +171,7 @@ I spent the day switching all of the screens from functions to classes so that w
 ### 4/17/2020 (4 hours)
 Starting working on the final report and getting together everything I would need for it. I also helped Maz with some of the navigation in the screens.
 
-## Total: 161 hours
+### 4/18/2020 ( 7 hours)
+I almost finished the entirety of the final report. I got everything written beside the conclusion. I still need to get it into the Wiki and then format it properly.
+
+## Total: 168 hours
