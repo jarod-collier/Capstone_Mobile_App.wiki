@@ -1,21 +1,21 @@
 Prepared by: Jarod Collier, Mazen Ashgar, and Brendan Cronan
 
-## Abstract
+# Abstract
 
 Our group spent this past semester building an app from scratch—with no experience in mobile app development—that combines basic functionality from Instagram and Reddit to help bridge some of the gaps in the Christian community. The app is called Curious Mind and the original idea came from talking with Pastor Marin from St. Johns Lutheran about how difficult it is for people to get in touch with their local pastor. When someone signs up for Curious Mind they have to input whether they are a pastor or a normal user as pastor profiles can add local events for people to go to, create a specialized profile page to show their certifications, and add other verified pastors through a unique security code. To make the app ready for deep, life-altering questions, we have given the user options—when posting a question—where they can choose to stay anonymous and if they would like to only allow pastors to comment on the post. Curious Mind also offers a liking feature to show others in the community some of the most top-voted questions. 
 
 Curious Mind has been developed with keeping in mind those who practice Apologetics—the religious discipline of defending religious doctrines through systematic argumentation and discourse. In the app, we hope to see questions such as: “Why would a good God allow evil to exist?”, “Do all religions ultimately point to the same God?”, and “Why does God remain so ‘hidden’?” We envision many users wanting to chime in and add their comments in a way that allows for a sincere dialogue to happen between other users and the pastors. We know that pastors have been trained and already have all of this knowledge in their heads, now we just want to give them the means to share it with the technical world through Curious Mind.
 
-Introduction
+# Introduction
 
 Community members who elect to download Curious Mind will first notice that it is available for both iPhone and Android users. We developed this app using React Native to allow us to write code that would be able to be exported to all mobile platforms. Each phone brand has its differences and when we needed to make sure those platform-specific dependencies worked, React Native allowed for simple if (iOS), else statements to ensure a smooth end-user experience. This idea of crossing over and allowing all platforms to use the app is also how we want the in-app experience to be shaped. Regardless of what Christian denomination the user is—they do not have to even be Christian—we encourage everyone to mix on the app and share their viewpoints from their own societal and cultural backgrounds. Within Christianity, you often hear about other denominations having slightly different views than one’s own and we want Curious Mind to be the medium in which everyone can come together and see those differences while also highlighting their similarities. To create this atmosphere, we are combining React Native’s front-end with Google’s Firebase Database functionality to store all of the information that will be used in Curious Mind. Our database will have three tables to store the posts and their comments, the different types of users, and the events that pastors can create to help organize the community. The entire system organization can be visualized in the following diagram (Figure 1).
 
 
-Figure 1: System Overview
+_Figure 1: System Overview_
 
-Curious Mind
+# Curious Mind
 
-Interactable Cards for Questions
+## Interactable Cards for Questions
 
 We aimed to find a happy medium for users to post questions that would be somewhere between a full picture and a comment—Instagram—and simply walls of text—Reddit. After searching through the different React Native packages for displaying content, we decided to go with their Shadow Cards package. The shadow cards are clickable and that allows us to show just a preview of the question on the main feed while the rest of the description and the comments for that question are visible upon clicking the question. The screen in Curious Mind that handles all of the questions is the Main Feed screen and it is shown in Figure 2 with some example questions. Also in Figure 2, the first and the fourth post do not say who they are posted by. This feature will be touched on later, but all questions are allowed to be posted anonymously if the user does not want their name attached to the post. Figure 3 shows an example of a thread screen where other people have commented on the original post. We can that the question was posted anonymously and that it has one like and one report on it as well. These features are used to show the community what questions may be most useful to read and then what questions they maybe should avoid. The original question has a comment made by the user “a”.
 
