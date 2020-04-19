@@ -1,6 +1,6 @@
 Prepared by: Jarod Collier, Mazen Ashgar, and Brendan Cronan
 
-# Abstract
+## Abstract
 
 Our group spent this past semester building an app from scratch—with no experience in mobile app development—that combines basic functionality from Instagram and Reddit to help bridge some of the gaps in the Christian community. The app is called Curious Mind and the original idea came from talking with Pastor Marin from St. Johns Lutheran about how difficult it is for people to get in touch with their local pastor. When someone signs up for Curious Mind they have to input whether they are a pastor or a normal user as pastor profiles can add local events for people to go to, create a specialized profile page to show their certifications, and add other verified pastors through a unique security code. To make the app ready for deep, life-altering questions, we have given the user options—when posting a question—where they can choose to stay anonymous and if they would like to only allow pastors to comment on the post. Curious Mind also offers a liking feature to show others in the community some of the most top-voted questions. 
 
