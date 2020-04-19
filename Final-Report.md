@@ -12,6 +12,7 @@ Community members who elect to download Curious Mind will first notice that it i
 
 
 ![System Overview](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/system_setup.png)
+
 _Figure 1: System Overview_
 
 # Curious Mind
@@ -21,9 +22,11 @@ _Figure 1: System Overview_
 We aimed to find a happy medium for users to post questions that would be somewhere between a full picture and a comment—Instagram—and simply walls of text—Reddit. After searching through the different React Native packages for displaying content, we decided to go with their Shadow Cards package. The shadow cards are clickable and that allows us to show just a preview of the question on the main feed while the rest of the description and the comments for that question are visible upon clicking the question. The screen in Curious Mind that handles all of the questions is the Main Feed screen and it is shown in Figure 2 with some example questions. Also in Figure 2, the first and the fourth post do not say who they are posted by. This feature will be touched on later, but all questions are allowed to be posted anonymously if the user does not want their name attached to the post. Figure 3 shows an example of a thread screen where other people have commented on the original post. We can that the question was posted anonymously and that it has one like and one report on it as well. These features are used to show the community what questions may be most useful to read and then what questions they maybe should avoid. The original question has a comment made by the user “a”.
 
  ![The Main Feed Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Main_feed.png)
+
 _Figure 2: The Main Feed Screen_
 
 ![The Thread Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Thread.png)
+
 _Figure 3: The Thread Screen_
 
 ### Creating a New Post
@@ -31,6 +34,7 @@ _Figure 3: The Thread Screen_
 When users have a question to pose to the community, they are welcome to click the second tab at the bottom of Curious Mind to navigate to the “Add a New Post” screen. This screen, shown in Figure 4, has four inputs that are sent to the database—the user’s question, the question’s description, a boolean to determine whether the post should be anonymous, and a boolean to determine whether to allow only pastors to comment. We later check these values stored in the database to determine whether the card on the main feed should display who posted it or whether the thread screen should allow non-pastor users to comment. The “Add comment:” and green “Post” button are removed from the thread screen if the user is not allowed to comment, otherwise it looks the same with the different cards.  
 
 ![Add a New Post Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/new_post.png)
+
 _Figure 4: Add a New Post Screen_
 
 ### Events 
@@ -38,9 +42,11 @@ _Figure 4: Add a New Post Screen_
 The goal of Curious Mind is to help connect the community to local pastors and other members who want to think deeply about certain aspects of life. In an attempt to achieve that and help people create friendships, we added an Events tab that pastors can use to show when certain get-togethers are happening around their town. We only allow pastors to create events as we do not want the screen filled with all of the clubs or social gatherings that people in the community may be apart of. If someone asks the pastor to post something and the pastor finds it acceptable, then it is allowed for there to be “less official” events on the screen. The Events Screen can be seen in Figure 5 and notice how there is no button to add an event as the current user signed in is not a pastor. When a pastor is signed in, they are able to access the “Add a New Event” screen that is shown in Figure 6.
 
 ![Event Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Event.png)
+
 _Figure 5: Event Screen_
 
 ![Adding an event](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Add_event.png)
+
 _Figure 6: Adding an event_
 
 ### Profile Screen
@@ -48,9 +54,11 @@ _Figure 6: Adding an event_
 The last tab that Curious Mind offers its users is the profile screen. This shows the user different statistics about their activity in the app and also allows them to put a description of themselves for others to see. When a pastor creates an account, their profile has three extra fields—Preach, Seminary, Pastor Code—to give other people who look at their account more information about where they preach, where they went to seminary, and the pastor code that is needed to sign up other pastors. This pastor code is randomly generated when a pastor signs up and is used to allow pastors to grow Curious Mind by adding other pastors. We do not want anybody to be able to sign up and have the privileges of a pastor, so we thought that the easiest way to determine if someone else is a pastor is to have the pastors themselves make the decision. The only way to see this code is if the pastor is logged in on their own account. Figure 7 shows an example pastor profile with the security code at the bottom. This code is then used by someone going through the pastor signup process as they would need that code once they reach the screen shown in Figure 8.
 
 ![Profile Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Profile.png)
+
 _Figure 7: Profile Screen_
 
 ![Signing up to be a pastor](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/pastor_sec_code.png)
+
 _Figure 8: Signing up to be a pastor_
 
 
@@ -62,6 +70,7 @@ _Figure 8: Signing up to be a pastor_
 The main code repository is hosted on a public GitHub repository. Within the repository are directories for the React Native front-end and the Firebase server backend. For the front-end code, the main file that handles calling all of the different files will be the App.js file. It then looks into the Screens/ directory to find all of the different screens that the app needs. We have specific Android and iOS directories to keep track of the platform-specific code that we need for Curious Mind. We use the master branch on GitHub to deploy the app while development branches are used to keep track of temporary changes, updates, or in-progress features. Figure 9 shows the structure of our repository.
 
 ![Repository Structure](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/dir_structure.png)
+
 _Figure 9: Repository Structure_
 
 # Domain Research
