@@ -15,7 +15,7 @@ _Figure 1: System Overview_
 
 # Curious Mind
 
-## Interactable Cards for Questions
+### Interactable Cards for Questions
 
 We aimed to find a happy medium for users to post questions that would be somewhere between a full picture and a comment—Instagram—and simply walls of text—Reddit. After searching through the different React Native packages for displaying content, we decided to go with their Shadow Cards package. The shadow cards are clickable and that allows us to show just a preview of the question on the main feed while the rest of the description and the comments for that question are visible upon clicking the question. The screen in Curious Mind that handles all of the questions is the Main Feed screen and it is shown in Figure 2 with some example questions. Also in Figure 2, the first and the fourth post do not say who they are posted by. This feature will be touched on later, but all questions are allowed to be posted anonymously if the user does not want their name attached to the post. Figure 3 shows an example of a thread screen where other people have commented on the original post. We can that the question was posted anonymously and that it has one like and one report on it as well. These features are used to show the community what questions may be most useful to read and then what questions they maybe should avoid. The original question has a comment made by the user “a”.
 
