@@ -39,13 +39,13 @@ _Figure 4: Add a New Post Screen_
 
 ### Events 
 
-The goal of Curious Mind is to help connect the community to local pastors and other members who want to think deeply about certain aspects of life. In an attempt to achieve that and help people create friendships, we added an Events tab that pastors can use to show when certain get-togethers are happening around their town. We only allow pastors to create events as we do not want the screen filled with all of the clubs or social gatherings that people in the community may be apart of. If someone asks the pastor to post something and the pastor finds it acceptable, then it is allowed for there to be “less official” events on the screen. The Events Screen can be seen in Figure 5 and notice how there is no button to add an event as the current user signed in is not a pastor. When a pastor is signed in, they are able to access the “Add a New Event” screen after clicking on the add button in Figure 6 and that takes them to Figure 7.
+The goal of Curious Mind is to help connect the community to local pastors and other members who want to think deeply about certain aspects of life. In an attempt to achieve that and help people create friendships, we added an Events tab that pastors can use to show when certain get-togethers are happening around their town. We only allow pastors to create events as we do not want the screen filled with all of the clubs or social gatherings that people in the community may be apart of. If someone asks the pastor to post something and the pastor finds it acceptable, then it is allowed for there to be “less official” events on the screen. The Events Screen can be seen in Figure 5 and notice how there is no button to add an event as the current user signed in is not a pastor. When a pastor is signed in, they are able to access the “Add a New Event” screen after clicking on the "Add New Event" button in Figure 6 and that takes them to Figure 7.
 
-![Event Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Event.png)
+![Event Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/user_event_screen.png)
 
 _Figure 5: Event Screen_
 
-![Add Event Button](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/user_event_screen.png)
+![Add Event Button](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Event.png)
 
 _Figure 6: Add Event Button_
 
