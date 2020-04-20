@@ -127,4 +127,7 @@ Added report functionality. Added reset password from profile screen. Started ad
 ### 4/17/2020 (10 hour)
 Refactored all the screens to work with classes. Got rid of unused/commented code. Fixed code styling issues.
 
-# Total: 171 hours
+### 4/19/2020 (8 hour)
+Created comment report function, cleared text input fields on login and new post screens. Changed app name after minor issues.
+
+# Total: 179 hours
