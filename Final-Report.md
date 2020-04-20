@@ -114,6 +114,10 @@ I wrote or created most of the sprint reports, presentations, and the poster so 
 
 ### Mazen
 
+Like Jarod, I have never created a mobile application before. I tried learning swift recently but 't like the fact that I had to rewrite the whole application to make it work on Android. During this project, I had to learn React Native from scratch, as well as some JavaScript basics. I was mainly tasked with the front end aspect of the app, creating the screens, adding elements to them, styling, and more. I also worked on the logic of retrieving input from the user and displaying different parts of the screen depending on the user type. I certainly can see the complexity in some daily used mobile applications look and layout. The react native community has great packages that make complex elements easier to work with, but the majority of them have poor documentation which made me realize the importance of detailed documentation.
+
+Midway through the project, I started working with the Firebase database to store and retrieve data from the cloud and display it on the screen. Firebase Functions made it easier to retrieve the data and store it automatically, but to display it neatly on the screen I had to learn some of the JavaScript basics like different types of loops and array functions. I truly like Firebase and would probably use it in future projects. 
+
 ### Brendan
 
 
