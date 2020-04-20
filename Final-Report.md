@@ -64,6 +64,7 @@ _Figure 8: Signing up to be a pastor_
 
 # Database Implementation
 
+Curious Mind uses Google's Firebase Realtime Database to store and retrieve data. Firebase offers automated authentication and registration of users, as well as database storage for data on the cloud. The database contains 3 primary collections. The "posts" table (Figure ##) for storing posts information, the "events" table (Figure ##) for storing events information, and the "userInfo" table (Figure ##) to store user data that can be used throughout the application. The Firebase Cloud Functions is a serverless framework that automatically runs backend code to simplify querying and updating of database content. Moreover, Firebase Rules allows access to data only if the user is authenticated to make the application more secure.
 
 # Repository Organization and Management
 
