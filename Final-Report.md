@@ -39,15 +39,19 @@ _Figure 4: Add a New Post Screen_
 
 ### Events 
 
-The goal of Curious Mind is to help connect the community to local pastors and other members who want to think deeply about certain aspects of life. In an attempt to achieve that and help people create friendships, we added an Events tab that pastors can use to show when certain get-togethers are happening around their town. We only allow pastors to create events as we do not want the screen filled with all of the clubs or social gatherings that people in the community may be apart of. If someone asks the pastor to post something and the pastor finds it acceptable, then it is allowed for there to be “less official” events on the screen. The Events Screen can be seen in Figure 5 and notice how there is no button to add an event as the current user signed in is not a pastor. When a pastor is signed in, they are able to access the “Add a New Event” screen that is shown in Figure 6.
+The goal of Curious Mind is to help connect the community to local pastors and other members who want to think deeply about certain aspects of life. In an attempt to achieve that and help people create friendships, we added an Events tab that pastors can use to show when certain get-togethers are happening around their town. We only allow pastors to create events as we do not want the screen filled with all of the clubs or social gatherings that people in the community may be apart of. If someone asks the pastor to post something and the pastor finds it acceptable, then it is allowed for there to be “less official” events on the screen. The Events Screen can be seen in Figure 5 and notice how there is no button to add an event as the current user signed in is not a pastor. When a pastor is signed in, they are able to access the “Add a New Event” screen after clicking on the add button in Figure 6 and that takes them to Figure 7.
 
 ![Event Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Event.png)
 
 _Figure 5: Event Screen_
 
+![Add Event Button](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/user_event_screen.png)
+
+_Figure 6: Add Event Button_
+
 ![Adding an event](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Add_event.png)
 
-_Figure 6: Adding an event_
+_Figure 7: Adding an event_
 
 ### Profile Screen
 
@@ -55,11 +59,11 @@ The last tab that Curious Mind offers its users is the profile screen. This show
 
 ![Profile Screen](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Profile.png)
 
-_Figure 7: Profile Screen_
+_Figure 8: Profile Screen_
 
 ![Signing up to be a pastor](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/pastor_sec_code.png)
 
-_Figure 8: Signing up to be a pastor_
+_Figure 9: Signing up to be a pastor_
 
 
 # Database Implementation
@@ -68,15 +72,15 @@ Curious Mind uses Google's Firebase Realtime Database to store and retrieve data
 
 ![Posts table](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/Post_tree.png)
 
-_Figure 9: Posts table_
+_Figure 10: Posts table_
 
 ![Events table](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/events_tree.png)
 
-_Figure 10: Events table_
+_Figure 11: Events table_
 
 ![User Information table](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/userInfo_tree.png)
 
-_Figure 11: User Information table_
+_Figure 12: User Information table_
 
 # Repository Organization and Management
 
@@ -84,7 +88,7 @@ The main code repository is hosted on a public GitHub repository. Within the rep
 
 ![Repository Structure](https://github.com/jarod-collier/capstone/blob/development/pictures_for_reports/Final%20Report/images/dir_structure.png)
 
-_Figure 12: Repository Structure_
+_Figure 13: Repository Structure_
 
 # Domain Research
 
