@@ -177,4 +177,7 @@ I almost finished the entirety of the final report. I got everything written bes
 ### 4/19/2020 (5 hours)
 The final report is now up on the wiki. I finished all of my coding issues that I needed to do and I also got working on making the final demo. 
 
-## Total: 173 hours
+### 4/20/2020 (4 hours)
+I finished the final demo and worked through some bugs that Maz and I found out to make the app a little more polished. We also started looking into the app store. 
+
+## Total: 177 hours
