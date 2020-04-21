@@ -4,6 +4,7 @@ Final Deliverables
 * [Final Poster](https://github.com/jarod-collier/capstone/wiki/Final-Poster)
 * [Lightning Talk](https://github.com/jarod-collier/capstone/wiki/Lightning-Talk)
 * [Final Report](https://github.com/jarod-collier/capstone/wiki/Final-Report)
+* [Final Demo](https://github.com/jarod-collier/capstone/wiki/Final-Demo)
 
 Deliverables
 * [Prospectus](https://github.com/jarod-collier/capstone/wiki/Prospectus)
