@@ -130,4 +130,7 @@ Refactored all the screens to work with classes. Got rid of unused/commented cod
 ### 4/19/2020 (8 hour)
 Created comment report function, cleared text input fields on login and new post screens. Changed app name after minor issues.
 
-# Total: 179 hours
+### 4/20/2020 (4 hour)
+Cleaned up node modules. Helped Jarod fix android new event pop up closing issue. Peer evaluations.
+
+# Total: 183 hours
