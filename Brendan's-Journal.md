@@ -136,4 +136,23 @@ Struggled with version management and one or two more bugs before finalizing all
 ### 4/6/2020 (1 hours)
 Wrote slides for presentation and did peer evals.
 
-# Total Hours: 119
+### 4/9/2020 (3 hours)
+Researched Firebase security
+
+### 4/18/2020 (5 hours)
+More research and began working/testing the different rules and restructuring DB to make rules more granular.
+
+### 4/19/2020 (1 hours)
+"Finished up" rules
+
+### 4/19/2020 Continued... (4 hours)
+Found that signing in and username validation didn't work with our security rules.  Spent a long time with Maz to fix the sign-in/sign-up process with our security.
+
+### 4/20/2020 (2 hours)
+Created a play store developer account and researched how to publish an android app.
+
+### 4/22/2020 (4 hours)
+Wrote up a portion of the final report, did a lot of work on building our app and deploying to the play store.
+
+
+# Total Hours: 136
