@@ -123,7 +123,9 @@ Like Jarod, I have never created a mobile application before. I tried learning s
 Midway through the project, I started working with the Firebase database to store and retrieve data from the cloud and display it on the screen. Firebase Functions made it easier to retrieve the data and store it automatically, but to display it neatly on the screen I had to learn some of the JavaScript basics like different types of loops and array functions. I truly like Firebase and would probably use it in future projects. 
 
 ### Brendan
+Similar to my teammates, I have never been near app development and learned a lot of things regarding UI and general app design.  I did have a good amount of experience working with javascript but I have never worked with a React-based framework like react-native.  I had used firebase before for my web applications class and found it easy to use but this app stretched my understanding and ability to use firebase in a big way.  I gained a new appreciation for Firebase and all of the things that you can do with it, especially the read and write rules that they provide a lot of utility for.  I also learned a lot about how to install new packages to an app and the build process.  
 
+Overall, I would say nearly every step of this project has been a significant learning experience for me and I am glad that we stretched our comfort zones and chose to go with something we didn't have a lot of foreknowledge about.
 
 # Software Engineering Code of Ethics and Professional Practice 
 
